@@ -5,7 +5,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 Última medición: todavía ninguna · Videos medidos: 0 · Con dato de 24 h: 0 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
-- **Línea base (Reels de 2026 antes del sistema, 15):** mediana 2.171 reproducciones, salto 30 %, 24.6 s de reproducción media; el mejor llegó a 54.834.
+- **Línea base (Reels de 2026 antes del sistema, 16):** mediana 2.097 reproducciones, salto 31 %, 24.6 s de reproducción media; el mejor llegó a 56.356.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
 ## Cada video
