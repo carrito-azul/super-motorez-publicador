@@ -32,7 +32,7 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 
 ## Para el siguiente guion
 - **Experimento sugerido:** un tipo de gancho aún sin probar (pregunta_directa), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-11-29-f1-desde-cero-cap-1-temporada` prueba paradoja; `2026-11-29-f1-desde-cero-cap-5-puntos` prueba paradoja. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-11-29-f1-desde-cero-cap-1-temporada` prueba paradoja; `2026-11-29-f1-desde-cero-cap-5-puntos` prueba paradoja; `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` prueba paradoja. No repitas esas pruebas.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
