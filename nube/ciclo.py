@@ -22,7 +22,7 @@ CAL, HIST, LOG, COLA = (os.path.join(RAIZ, n) for n in ("calendario.csv", "histo
 MED, FICHAS, REND = (os.path.join(RAIZ, n) for n in ("mediciones.csv", "fichas", "rendimiento.md"))
 
 # ---------- Configuracion ----------
-FRANJAS = [(18, 0)]          # Super Motorez: siempre a las 6:00 p. m. (decision del creador, 27 nov 2026)
+FRANJAS = [(20, 30)]         # Super Motorez: 8:30 p. m. (decision del creador, 4 dic 2026: a las 6 p. m. los reels se saltaban mas)
 EXPLORACION = 0.0           # 1 de cada 4 veces prueba otra franja distinta a la mejor
 SEPARACION_MIN_HORAS = 14   # minimo entre publicaciones (14 h deja llegar a cualquier franja al dia siguiente)
 CARRUSEL = "carrusel"        # franja especial: los carruseles van aparte de los Reels y no cuentan para horarios
