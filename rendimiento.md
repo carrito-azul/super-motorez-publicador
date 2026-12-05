@@ -2,10 +2,10 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-04 21:58 · Videos medidos: 1 · Con dato de 24 h: 0 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-04 23:58 · Videos medidos: 1 · Con dato de 24 h: 0 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
-- **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-1-temporada` con 1.426 reproducciones (medición 1h). Gancho: «Antonelli ya es campeón del mundo… y la temporada todavía no se acaba.».
+- **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-1-temporada` con 1.943 reproducciones (medición 3h). Gancho: «Antonelli ya es campeón del mundo… y la temporada todavía no se acaba.».
 - **Línea base (Reels de 2026 antes del sistema, 17):** mediana 2.188 reproducciones, salto 33 %, 24.5 s de reproducción media; el mejor llegó a 57.588.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
@@ -13,7 +13,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 
 | Video | Salió | Gancho (tipo) | Dur. | Vistas 24 h | Salto 24 h | Retención | Compart./1.000 | Guard./1.000 | Último dato |
 |---|---|---|---|---|---|---|---|---|---|
-| `2026-11-29-f1-desde-cero-cap-1-temporada` | 12-04 20:32 | paradoja | 103 s | — | — | — | — | — | 1.426 vistas (1h) |
+| `2026-11-29-f1-desde-cero-cap-1-temporada` | 12-04 20:32 | paradoja | 103 s | — | — | — | — | — | 1.943 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
