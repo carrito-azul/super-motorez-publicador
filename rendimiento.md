@@ -2,10 +2,10 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-04 23:58 · Videos medidos: 1 · Con dato de 24 h: 0 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-05 23:08 · Videos medidos: 2 · Con dato de 24 h: 1 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
-- **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-1-temporada` con 1.943 reproducciones (medición 3h). Gancho: «Antonelli ya es campeón del mundo… y la temporada todavía no se acaba.».
+- **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-1-temporada` con 3.812 reproducciones (medición 24h). Gancho: «Antonelli ya es campeón del mundo… y la temporada todavía no se acaba.».
 - **Línea base (Reels de 2026 antes del sistema, 18):** mediana 2.244 reproducciones, salto 32 %, 24.6 s de reproducción media; el mejor llegó a 58.608.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
@@ -13,7 +13,8 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 
 | Video | Salió | Gancho (tipo) | Dur. | Vistas 24 h | Salto 24 h | Retención | Compart./1.000 | Guard./1.000 | Último dato |
 |---|---|---|---|---|---|---|---|---|---|
-| `2026-11-29-f1-desde-cero-cap-1-temporada` | 12-04 20:32 | paradoja | 103 s | — | — | — | — | — | 1.943 vistas (3h) |
+| `2026-11-29-f1-desde-cero-cap-1-temporada` | 12-04 20:32 | paradoja | 103 s | 3.812 | 32 % | 32 % | 4.7 | 9.2 | 3.812 vistas (24h) |
+| `2026-11-29-f1-desde-cero-cap-5-puntos` | 12-05 23:08 ⚠ | paradoja | 104 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -25,16 +26,64 @@ Hipótesis (14 nov 2026, con 5 videos): para llegar lejos un video tiene que pas
 
 | Video | 1 · Gancho (salto) | 2 · Retención | 3 · Compart./1.000 | Vistas 24 h | Primera puerta que falla → qué arreglar |
 |---|---|---|---|---|---|
-| (todavía no hay videos con dato de 24 h) | | | | | |
+| `2026-11-29-f1-desde-cero-cap-1-temporada` | 🟡 32 % | 🟡 32 % | 🟡 4.7 | 3.812 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 
 ## Qué decisión funciona mejor
 
 Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con 3-9, una **tendencia**; con 10 o más, una **regla**. Se ordena por salto (lo que más predice si Instagram lo sigue mostrando).
 
+**Tipo de gancho**
+
+| Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
+|---|---|---|---|---|---|---|
+| paradoja | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
+
+Sin datos todavía: pregunta_directa, reto_al_espectador, dato_impactante, imagina, historia, afirmacion_contraria, promesa.
+
+**Emoción principal**
+
+| Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
+|---|---|---|---|---|---|---|
+| curiosidad | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
+
+**Categoría**
+
+| Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
+|---|---|---|---|---|---|---|
+| educativo_serie_f1_desde_cero | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
+
+**Tipo de cierre**
+
+| Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
+|---|---|---|---|---|---|---|
+| llamado_guardar | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
+
+Sin datos todavía: pregunta, reflexion, llamado_seguir, llamado_comentar, llamado_enviar.
+
+**Relato bíblico**
+
+| Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
+|---|---|---|---|---|---|---|
+| sin relato | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
+
+**Estilo visual**
+
+| Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
+|---|---|---|---|---|---|---|
+| CODE ART 2D: la recta de noche desde arriba, el globo con el anillo del año, paneles y barras | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
+
+**Duración**
+
+| Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
+|---|---|---|---|---|---|---|
+| más de 60 s | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
+
 ## Para el siguiente guion
+- **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-29-f1-desde-cero-cap-1-temporada` (paradoja: «Antonelli ya es campeón del mundo… y la temporada todavía no se acaba.», salto 32 %). Mantén su forma salvo en la variable que se pruebe.
+- **Compartidos:** ningún video llega todavía a la meta. Prueba un cierre que invite a enviarlo («mándaselo a quien…») o un tema que la gente quiera mandarle a alguien concreto.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (pregunta_directa), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-11-29-f1-desde-cero-cap-5-puntos` prueba paradoja; `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` prueba paradoja. No repitas esas pruebas.
-- **Esperando datos:** 2026-11-29-f1-desde-cero-cap-1-temporada (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Ya en cola (aún no publicados):** `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` prueba paradoja. No repitas esas pruebas.
+- **Esperando datos:** 2026-11-29-f1-desde-cero-cap-5-puntos (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
