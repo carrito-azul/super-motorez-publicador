@@ -82,7 +82,7 @@ Sin datos todavía: pregunta, reflexion, llamado_seguir, llamado_comentar, llama
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-29-f1-desde-cero-cap-1-temporada` (paradoja: «Antonelli ya es campeón del mundo… y la temporada todavía no se acaba.», salto 32 %). Mantén su forma salvo en la variable que se pruebe.
 - **Compartidos:** ningún video llega todavía a la meta. Prueba un cierre que invite a enviarlo («mándaselo a quien…») o un tema que la gente quiera mandarle a alguien concreto.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (pregunta_directa), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` prueba paradoja. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` prueba paradoja; `2026-12-06-verstappen-gano-abu-dabi-con-el-auto-cay` prueba paradoja; `2026-12-06-verstappen-hook-b` prueba promesa_cumplida. No repitas esas pruebas.
 - **Esperando datos:** 2026-11-29-f1-desde-cero-cap-5-puntos (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
