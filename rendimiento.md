@@ -6,7 +6,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-1-temporada` con 3.812 reproducciones (medición 24h). Gancho: «Antonelli ya es campeón del mundo… y la temporada todavía no se acaba.».
-- **Línea base (Reels de 2026 antes del sistema, 18):** mediana 2.244 reproducciones, salto 32 %, 24.6 s de reproducción media; el mejor llegó a 58.608.
+- **Línea base (Reels de 2026 antes del sistema, 19):** mediana 2.317 reproducciones, salto 32 %, 24.7 s de reproducción media; el mejor llegó a 59.010.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
 ## Cada video
