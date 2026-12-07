@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-07 16:15 · Videos medidos: 5 · Con dato de 24 h: 2 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-07 18:15 · Videos medidos: 5 · Con dato de 24 h: 2 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-5-puntos` con 4.196 reproducciones (medición 24h). Gancho: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.».
@@ -17,7 +17,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-29-f1-desde-cero-cap-5-puntos` | 12-05 23:08 ⚠ | paradoja | 104 s | 4.196 | 24 % | 47 % | 1.7 | 6.9 | 4.196 vistas (24h) |
 | `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` | 12-06 20:31 | paradoja | 83 s | — | — | — | — | — | 1.378 vistas (3h) |
 | `2026-12-06-verstappen-gano-abu-dabi-con-el-auto-cay` 🧪 | 12-07 09:01 | paradoja | 68 s | — | — | — | — | — | 1.557 vistas (3h) |
-| `2026-12-06-verstappen-hook-b` 🧪 | 12-07 15:01 | promesa_cumplida | 70 s | — | — | — | — | — | 142 vistas (1h) |
+| `2026-12-06-verstappen-hook-b` 🧪 | 12-07 15:01 | promesa_cumplida | 70 s | — | — | — | — | — | 146 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
