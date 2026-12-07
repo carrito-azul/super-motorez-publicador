@@ -1,7 +1,7 @@
 {
  "carpeta": "2026-12-06-verstappen-hook-b",
  "prueba": true,
- "publicar": "2026-12-07 09:00",
+ "publicar": "2026-12-07 15:00",
  "ab": "verstappen-abu-dabi-hook",
  "version_ab": "B",
  "gancho_texto": "Verstappen le prometió a su familia ganar esta carrera… y lo cumplió.",
@@ -22,8 +22,8 @@
  "estilo_visual": "CODE ART 2D: F1 de noche desde arriba, Red Bull azul; estilo de producción nuevo (transiciones en cada corte, motores variados, radio y sonidos de boxes)",
  "voz": "Antonio (ElevenLabs)",
  "musica": false,
- "hora_publicacion": "09:00 COT (reel de prueba)",
+ "hora_publicacion": "15:00 COT (reel de prueba; la A salió a las 9:00)",
  "hipotesis": "Una promesa familiar cumplida (emoción) en el primer segundo retiene más que la paradoja del auto roto de la versión A",
  "variable_probada": "gancho_tipo",
- "otros_cambios": "Primer video con el estilo de producción predeterminado del 6 dic (transiciones con whoosh y clic, cama de motor variada, radio, pistolas); sígueme después del giro (al caer a P6), pedido por el creador"
+ "otros_cambios": "Primer video con el estilo de producción predeterminado del 6 dic (transiciones con whoosh y clic, cama de motor variada, radio, pistolas); sígueme después del giro (al caer a P6), pedido por el creador; salió 6 h después que la A: a las 9:00 la nube la tomó por duplicada de la A (misma descripción) y no la publicó; se compara con la A a igual edad (1 h, 3 h)"
 }

@@ -1,16 +1,16 @@
 {
  "carpeta": "2026-12-06-verstappen-hook-b",
  "asset": "2026-12-06-verstappen-hook-b.mp4",
- "tema": "Verstappen ganó con el auto roto",
- "ig": "¿Cómo ganó Verstappen en Abu Dabi con el auto cayéndose a pedazos?\n\nPor radio dijo «Imposible». Cayó al sexto lugar… y aun así remontó hasta el primero, en su última carrera con su ingeniero de once años.\n\nEnvíaselo a tu amigo que ama la F1 o que está iniciando a verla 🏁\n\n#F1 #Formula1 #MaxVerstappen #AbuDhabiGP #RedBullRacing",
+ "tema": "Verstappen ganó con el auto roto (B)",
+ "ig": "Verstappen le prometió a su familia ganar en Abu Dabi… y lo cumplió con el auto roto.\n\nPor radio dijo «Imposible». Cayó al sexto lugar y aun así remontó hasta el primero, en su última carrera con su ingeniero de once años.\n\nEnvíaselo a tu amigo que ama la F1 o que está iniciando a verla 🏁\n\n#F1 #Formula1 #MaxVerstappen #AbuDhabiGP #RedBullRacing",
  "yt_titulo": "",
  "yt_descripcion": "",
  "yt_comentario": "",
- "detectado": "2026-12-06 22:16",
+ "detectado": "2026-12-07 14:26",
  "ficha": {
   "carpeta": "2026-12-06-verstappen-hook-b",
   "prueba": true,
-  "publicar": "2026-12-07 09:00",
+  "publicar": "2026-12-07 15:00",
   "ab": "verstappen-abu-dabi-hook",
   "version_ab": "B",
   "gancho_texto": "Verstappen le prometió a su familia ganar esta carrera… y lo cumplió.",
@@ -31,10 +31,10 @@
   "estilo_visual": "CODE ART 2D: F1 de noche desde arriba, Red Bull azul; estilo de producción nuevo (transiciones en cada corte, motores variados, radio y sonidos de boxes)",
   "voz": "Antonio (ElevenLabs)",
   "musica": false,
-  "hora_publicacion": "09:00 COT (reel de prueba)",
+  "hora_publicacion": "15:00 COT (reel de prueba; la A salió a las 9:00)",
   "hipotesis": "Una promesa familiar cumplida (emoción) en el primer segundo retiene más que la paradoja del auto roto de la versión A",
   "variable_probada": "gancho_tipo",
-  "otros_cambios": "Primer video con el estilo de producción predeterminado del 6 dic (transiciones con whoosh y clic, cama de motor variada, radio, pistolas); sígueme después del giro (al caer a P6), pedido por el creador"
+  "otros_cambios": "Primer video con el estilo de producción predeterminado del 6 dic (transiciones con whoosh y clic, cama de motor variada, radio, pistolas); sígueme después del giro (al caer a P6), pedido por el creador; salió 6 h después que la A: a las 9:00 la nube la tomó por duplicada de la A (misma descripción) y no la publicó; se compara con la A a igual edad (1 h, 3 h)"
  },
  "portada": "2026-12-06-verstappen-hook-b.jpg"
 }
