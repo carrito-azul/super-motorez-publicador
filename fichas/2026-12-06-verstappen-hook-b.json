@@ -12,10 +12,10 @@
  "tema": "Verstappen gana Abu Dabi 2026: la jugada de los pits, el auto que se rompe (cae a P6) y la remontada con blandas; última carrera con Lambiase, por su tío",
  "categoria": "actualidad_carrera",
  "emocion": "asombro",
- "duracion_s": 67,
- "palabras_guion": 185,
+ "duracion_s": 70,
+ "palabras_guion": 191,
  "velocidad_voz": 1,
- "estructura": "paradoja → dónde/cómo → salida P4→P2 → jugada de pits → P1 → se rompe (radio «Imposible») → P6 → blandas → cacería → P1 → 11 años con su ingeniero, por su tío → no X: Y → cierre",
+ "estructura": "promesa cumplida → dónde/cómo → salida P4→P2 → jugada de pits → P1 → se rompe (radio «Imposible») → P6 → sígueme («Sígueme, que ahora viene lo mejor») → blandas → cacería → P1 → 11 años con su ingeniero, por su tío → no X: Y → cierre",
  "estudio_citado": false,
  "cierre_tipo": "llamado_enviar",
  "cierre_texto": "Envíaselo a tu amigo que ama la F1 o que está iniciando a verla.",
@@ -25,5 +25,5 @@
  "hora_publicacion": "09:00 COT (reel de prueba)",
  "hipotesis": "Una promesa familiar cumplida (emoción) en el primer segundo retiene más que la paradoja del auto roto de la versión A",
  "variable_probada": "gancho_tipo",
- "otros_cambios": "Primer video con el estilo de producción predeterminado del 6 dic (transiciones con whoosh y clic, cama de motor variada, radio, pistolas)"
+ "otros_cambios": "Primer video con el estilo de producción predeterminado del 6 dic (transiciones con whoosh y clic, cama de motor variada, radio, pistolas); sígueme después del giro (al caer a P6), pedido por el creador"
 }
