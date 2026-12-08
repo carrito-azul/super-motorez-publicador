@@ -64,3 +64,4 @@
 2026-12-08 12:00 Agendado 2026-12-08-calentar-el-carro -> 2026-12-09 20:30 (fijo: fecha de la ficha)
 2026-12-08 12:30 Agendado 2026-12-08-la-f1-desde-cero-cap-3-para-que-sirven-l -> 2026-12-10 20:30 (fijo: fecha de la ficha)
 2026-12-08 13:00 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-08 13:15 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
