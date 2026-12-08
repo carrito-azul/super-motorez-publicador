@@ -76,3 +76,4 @@
 2026-12-08 15:15 Medicion 24h de 2026-12-06-verstappen-hook-b: 147 vistas, salto 35.7 %, 21.8 s de media, 1 compartidos
 2026-12-08 15:30 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-08 15:45 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-08 16:00 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
