@@ -6,7 +6,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-5-puntos` con 4.196 reproducciones (medición 24h). Gancho: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.».
-- **Línea base (Reels de 2026 antes del sistema, 20):** mediana 2.266 reproducciones, salto 32 %, 25.0 s de reproducción media; el mejor llegó a 59.447.
+- **Línea base (Reels de 2026 antes del sistema, 23):** mediana 2.366 reproducciones, salto 32 %, 25.3 s de reproducción media; el mejor llegó a 59.794.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
 ## Cada video
