@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-07 23:45 · Videos medidos: 6 · Con dato de 24 h: 3 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-08 09:15 · Videos medidos: 6 · Con dato de 24 h: 4 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-5-puntos` con 4.196 reproducciones (medición 24h). Gancho: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.».
@@ -16,7 +16,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-11-29-f1-desde-cero-cap-1-temporada` | 12-04 20:32 | paradoja | 103 s | 3.812 | 32 % | 32 % | 4.7 | 9.2 | 4.046 vistas (72h) |
 | `2026-11-29-f1-desde-cero-cap-5-puntos` | 12-05 23:08 ⚠ | paradoja | 104 s | 4.196 | 24 % | 47 % | 1.7 | 6.9 | 4.196 vistas (24h) |
 | `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` | 12-06 20:31 | paradoja | 83 s | 2.229 | 33 % | 38 % | 4.7 | 5.2 | 2.229 vistas (24h) |
-| `2026-12-06-verstappen-gano-abu-dabi-con-el-auto-cay` 🧪 | 12-07 09:01 | paradoja | 68 s | — | — | — | — | — | 1.557 vistas (3h) |
+| `2026-12-06-verstappen-gano-abu-dabi-con-el-auto-cay` 🧪 | 12-07 09:01 | paradoja | 68 s | 3.988 | 26 % | 46 % | 6.9 | 10.4 | 3.988 vistas (24h) |
 | `2026-12-06-verstappen-hook-b` 🧪 | 12-07 15:01 | promesa_cumplida | 70 s | — | — | — | — | — | 146 vistas (3h) |
 | `2026-12-06-verstappen-ganador` | 12-07 20:31 | paradoja | 68 s | — | — | — | — | — | 1.626 vistas (3h) |
 
@@ -33,6 +33,7 @@ Hipótesis (14 nov 2026, con 5 videos): para llegar lejos un video tiene que pas
 | `2026-11-29-f1-desde-cero-cap-1-temporada` | 🟡 32 % | 🟡 32 % | 🟡 4.7 | 3.812 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-11-29-f1-desde-cero-cap-5-puntos` | 🟢 24 % | 🟡 47 % | 🔴 1.7 | 4.196 | puerta 2 → la montaña rusa (`guia/guion.md`): curvas cada ~5 s, primera respuesta a la mitad |
 | `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` | 🟡 33 % | 🟡 38 % | 🟡 4.7 | 2.229 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
+| `2026-12-06-verstappen-gano-abu-dabi-con-el-auto-cay` | 🟢 26 % | 🟡 46 % | 🟢 6.9 | 3.988 | puerta 2 → la montaña rusa (`guia/guion.md`): curvas cada ~5 s, primera respuesta a la mitad |
 
 ## Qué decisión funciona mejor
 
@@ -42,7 +43,7 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| paradoja | 3 | 3.412 | 30 % | 39 % | 3.7 | tendencia |
+| paradoja | 4 | 3.556 | 29 % | 41 % | 4.5 | tendencia |
 
 Sin datos todavía: pregunta_directa, reto_al_espectador, dato_impactante, imagina, historia, afirmacion_contraria, promesa.
 
@@ -50,33 +51,37 @@ Sin datos todavía: pregunta_directa, reto_al_espectador, dato_impactante, imagi
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
+| asombro | 1 | 3.988 | 26 % | 46 % | 6.9 | pista (1 video) |
 | curiosidad | 3 | 3.412 | 30 % | 39 % | 3.7 | tendencia |
 
 **Categoría**
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
+| actualidad_carrera | 1 | 3.988 | 26 % | 46 % | 6.9 | pista (1 video) |
 | educativo_serie_f1_desde_cero | 3 | 3.412 | 30 % | 39 % | 3.7 | tendencia |
 
 **Tipo de cierre**
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
+| llamado_enviar | 1 | 3.988 | 26 % | 46 % | 6.9 | pista (1 video) |
 | llamado_guardar | 3 | 3.412 | 30 % | 39 % | 3.7 | tendencia |
 
-Sin datos todavía: pregunta, reflexion, llamado_seguir, llamado_comentar, llamado_enviar.
+Sin datos todavía: pregunta, reflexion, llamado_seguir, llamado_comentar.
 
 **Relato bíblico**
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| sin relato | 3 | 3.412 | 30 % | 39 % | 3.7 | tendencia |
+| sin relato | 4 | 3.556 | 29 % | 41 % | 4.5 | tendencia |
 
 **Estilo visual**
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
 | CODE ART 2D: Spa bajo la lluvia desde arriba, tablas de puntos, el reglamento, columnas de podio | 1 | 4.196 | 24 % | 47 % | 1.7 | pista (1 video) |
+| CODE ART 2D: F1 de noche desde arriba, Red Bull azul; estilo de producción nuevo (transiciones en cada corte, motores variados, radio y sonidos de boxes) | 1 | 3.988 | 26 % | 46 % | 6.9 | pista (1 video) |
 | CODE ART 2D: la recta de noche desde arriba, el globo con el anillo del año, paneles y barras | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
 | CODE ART 2D: dos copas bajo focos, cascos, barras apiladas, la recta de Abu Dabi de noche | 1 | 2.229 | 33 % | 38 % | 4.7 | pista (1 video) |
 
@@ -84,14 +89,13 @@ Sin datos todavía: pregunta, reflexion, llamado_seguir, llamado_comentar, llama
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| más de 60 s | 3 | 3.412 | 30 % | 39 % | 3.7 | tendencia |
+| más de 60 s | 4 | 3.556 | 29 % | 41 % | 4.5 | tendencia |
 
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-29-f1-desde-cero-cap-5-puntos` (paradoja: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.», salto 24 %). Mantén su forma salvo en la variable que se pruebe.
-- **Compartidos:** ningún video llega todavía a la meta. Prueba un cierre que invite a enviarlo («mándaselo a quien…») o un tema que la gente quiera mandarle a alguien concreto.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (pregunta_directa), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
 - **Ya en cola (aún no publicados):** `2026-12-07-f1-desde-cero-cap-2-fin-de-semana` prueba paradoja. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-06-verstappen-ganador, 2026-12-06-verstappen-gano-abu-dabi-con-el-auto-cay, 2026-12-06-verstappen-hook-b (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Esperando datos:** 2026-12-06-verstappen-ganador, 2026-12-06-verstappen-hook-b (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
