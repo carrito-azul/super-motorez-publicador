@@ -185,3 +185,4 @@
 2026-12-09 15:30 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-09 15:45 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-09 16:00 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-09 16:15 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
