@@ -101,3 +101,4 @@
 2026-12-08 20:31 2026-12-07-f1-desde-cero-cap-2-fin-de-semana.mp4 borrado de GitHub
 2026-12-08 20:31 2026-12-07-f1-desde-cero-cap-2-fin-de-semana.jpg borrado de GitHub
 2026-12-08 20:31 Medicion 24h de 2026-12-06-verstappen-ganador: 1863 vistas, salto 27.7 %, 29.3 s de media, 25 compartidos
+2026-12-08 20:45 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
