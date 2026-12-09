@@ -120,3 +120,4 @@
 2026-12-08 23:45 Medicion 3h de 2026-12-07-f1-desde-cero-cap-2-fin-de-semana: 1613 vistas, salto 27.9 %, 25.7 s de media, 4 compartidos
 2026-12-09 00:00 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-09 00:15 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-09 00:30 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
