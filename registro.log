@@ -113,3 +113,5 @@
 2026-12-08 22:45 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-08 23:00 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-08 23:07 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-08 23:15 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-08 23:15 Medicion 72h de 2026-11-29-f1-desde-cero-cap-5-puntos: 4880 vistas, salto 23.7 %, 48.3 s de media, 7 compartidos

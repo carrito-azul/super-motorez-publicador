@@ -2,10 +2,10 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-08 21:45 · Videos medidos: 7 · Con dato de 24 h: 6 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-08 23:15 · Videos medidos: 7 · Con dato de 24 h: 6 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
-- **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-5-puntos` con 4.196 reproducciones (medición 24h). Gancho: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.».
+- **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-5-puntos` con 4.880 reproducciones (medición 72h). Gancho: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.».
 - **Línea base (Reels de 2026 antes del sistema, 23):** mediana 2.366 reproducciones, salto 32 %, 25.3 s de reproducción media; el mejor llegó a 59.794.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
@@ -14,7 +14,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | Video | Salió | Gancho (tipo) | Dur. | Vistas 24 h | Salto 24 h | Retención | Compart./1.000 | Guard./1.000 | Último dato |
 |---|---|---|---|---|---|---|---|---|---|
 | `2026-11-29-f1-desde-cero-cap-1-temporada` | 12-04 20:32 | paradoja | 103 s | 3.812 | 32 % | 32 % | 4.7 | 9.2 | 4.046 vistas (72h) |
-| `2026-11-29-f1-desde-cero-cap-5-puntos` | 12-05 23:08 ⚠ | paradoja | 104 s | 4.196 | 24 % | 47 % | 1.7 | 6.9 | 4.196 vistas (24h) |
+| `2026-11-29-f1-desde-cero-cap-5-puntos` | 12-05 23:08 ⚠ | paradoja | 104 s | 4.196 | 24 % | 47 % | 1.7 | 6.9 | 4.880 vistas (72h) |
 | `2026-11-29-f1-desde-cero-cap-6-dos-campeonatos` | 12-06 20:31 | paradoja | 83 s | 2.229 | 33 % | 38 % | 4.7 | 5.2 | 2.229 vistas (24h) |
 | `2026-12-06-verstappen-gano-abu-dabi-con-el-auto-cay` 🧪 | 12-07 09:01 | paradoja | 68 s | 3.988 | 26 % | 46 % | 6.9 | 10.4 | 3.988 vistas (24h) |
 | `2026-12-06-verstappen-hook-b` 🧪 | 12-07 15:01 | promesa_cumplida | 70 s | 147 | 36 % | 31 % | 7.7 | 0.0 | 147 vistas (24h) |
