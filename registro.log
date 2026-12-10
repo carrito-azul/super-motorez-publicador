@@ -211,3 +211,4 @@
 2026-12-09 20:31 Medicion 72h de 2026-11-29-f1-desde-cero-cap-6-dos-campeonatos: 2409 vistas, salto 33 %, 31.7 s de media, 12 compartidos
 2026-12-09 20:31 Medicion 24h de 2026-12-07-f1-desde-cero-cap-2-fin-de-semana: 2275 vistas, salto 29 %, 30.1 s de media, 7 compartidos
 2026-12-09 20:40 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-09 20:45 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
