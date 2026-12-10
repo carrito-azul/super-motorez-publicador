@@ -219,3 +219,4 @@
 2026-12-09 21:45 Medicion 1h de 2026-12-08-calentar-el-carro: 1358 vistas, salto 33.6 %, 16.5 s de media, 1 compartidos
 2026-12-09 21:47 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-09 22:00 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-09 22:15 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
