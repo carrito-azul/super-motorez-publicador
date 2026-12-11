@@ -114,7 +114,7 @@ Sin datos todavía: pregunta, reflexion, llamado_seguir, llamado_comentar.
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-29-f1-desde-cero-cap-5-puntos` (paradoja: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.», salto 24 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (reto_al_espectador), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-` prueba contradiccion_con_numero; `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` prueba afirmacion_contraria. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-` prueba contradiccion_con_numero; `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` prueba afirmacion_contraria; `2026-12-11-verstappen-en-daytona-por-que-el-campeon` prueba pregunta_directa. No repitas esas pruebas.
 - **Esperando datos:** 2026-12-08-la-f1-desde-cero-cap-3-para-que-sirven-l (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
