@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-10 21:43 · Videos medidos: 9 · Con dato de 24 h: 8 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-10 23:45 · Videos medidos: 9 · Con dato de 24 h: 8 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-5-puntos` con 4.880 reproducciones (medición 72h). Gancho: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.».
@@ -21,7 +21,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-06-verstappen-ganador` | 12-07 20:31 | paradoja | 68 s | 1.863 | 28 % | 43 % | 15.5 | 13.6 | 1.900 vistas (72h) |
 | `2026-12-07-f1-desde-cero-cap-2-fin-de-semana` | 12-08 20:31 | paradoja | 71 s | 2.275 | 29 % | 42 % | 3.6 | 11.9 | 2.275 vistas (24h) |
 | `2026-12-08-calentar-el-carro` | 12-09 20:31 | pregunta_directa | 46 s | 2.325 | 42 % | 33 % | 1.5 | 4.4 | 2.325 vistas (24h) |
-| `2026-12-08-la-f1-desde-cero-cap-3-para-que-sirven-l` | 12-10 20:31 | paradoja | 60 s | — | — | — | — | — | 696 vistas (1h) |
+| `2026-12-08-la-f1-desde-cero-cap-3-para-que-sirven-l` | 12-10 20:31 | paradoja | 60 s | — | — | — | — | — | 1.362 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
