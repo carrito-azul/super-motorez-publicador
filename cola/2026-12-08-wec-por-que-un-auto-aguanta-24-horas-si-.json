@@ -6,7 +6,7 @@
  "yt_titulo": "",
  "yt_descripcion": "",
  "yt_comentario": "",
- "detectado": "2026-12-08 12:58",
+ "detectado": "2026-12-10 19:40",
  "ficha": {
   "carpeta": "2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-",
   "gancho_texto": "El ganador de Le Mans corre 24 horas y para 32 veces. ¿Cómo aguanta?",
@@ -32,7 +32,7 @@
   "hipotesis": "Una contradicción con un número concreto (32 paradas en 24 horas) retiene más que la paradoja sola, porque el número se entiende en un segundo",
   "variable_probada": "gancho_contradiccion_numero",
   "otros_cambios": "Sin serie; primer video de WEC; el auto dibujado es un hypercar (habitáculo cerrado, sin logos, dimensiones de referencia del reglamento LMDh)",
-  "publicar": "pendiente de la fecha que decida el creador",
+  "publicar": "2026-12-11 20:30",
   "pendiente": "Verificar la forma del hypercar (dibujo genérico, no un modelo concreto); verificar 45 min y 32 paradas (24h-lemans.com) y 20.000 cambios (Porsche, cifra del fabricante); tema técnico de @tomcra223 sin confirmar"
  },
  "portada": "2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-.jpg"
