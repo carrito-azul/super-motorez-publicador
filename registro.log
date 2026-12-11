@@ -311,3 +311,4 @@
 2026-12-10 19:15 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-10 19:30 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
 2026-12-10 19:35 ERROR en tomar_cola: ValueError: time data 'pendiente de la fecha que decida el creador' does not match format '%Y-%m-%d %H:%M'
+2026-12-10 19:45 Agendado 2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si- -> 2026-12-11 20:30 (fijo: fecha de la ficha)
