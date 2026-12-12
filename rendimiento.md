@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-10 23:45 · Videos medidos: 9 · Con dato de 24 h: 8 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-10 23:45 · Videos medidos: 10 · Con dato de 24 h: 8 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-11-29-f1-desde-cero-cap-5-puntos` con 4.880 reproducciones (medición 72h). Gancho: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.».
@@ -22,6 +22,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-07-f1-desde-cero-cap-2-fin-de-semana` | 12-08 20:31 | paradoja | 71 s | 2.275 | 29 % | 42 % | 3.6 | 11.9 | 2.275 vistas (24h) |
 | `2026-12-08-calentar-el-carro` | 12-09 20:31 | pregunta_directa | 46 s | 2.325 | 42 % | 33 % | 1.5 | 4.4 | 2.325 vistas (24h) |
 | `2026-12-08-la-f1-desde-cero-cap-3-para-que-sirven-l` | 12-10 20:31 | paradoja | 60 s | — | — | — | — | — | 1.362 vistas (3h) |
+| `2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-` | 12-11 20:30 | contradiccion_con_numero | 40 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -114,8 +115,8 @@ Sin datos todavía: pregunta, reflexion, llamado_seguir, llamado_comentar.
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-29-f1-desde-cero-cap-5-puntos` (paradoja: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.», salto 24 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (reto_al_espectador), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-` prueba contradiccion_con_numero; `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` prueba afirmacion_contraria; `2026-12-11-verstappen-en-daytona-por-que-el-campeon` prueba pregunta_directa. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-08-la-f1-desde-cero-cap-3-para-que-sirven-l (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Ya en cola (aún no publicados):** `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` prueba afirmacion_contraria; `2026-12-11-verstappen-en-daytona-por-que-el-campeon` prueba pregunta_directa. No repitas esas pruebas.
+- **Esperando datos:** 2026-12-08-la-f1-desde-cero-cap-3-para-que-sirven-l, 2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si- (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
