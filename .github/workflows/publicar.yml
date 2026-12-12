@@ -24,6 +24,8 @@ jobs:
       - name: Ciclo (agendar, publicar, medir)
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGINA_TOKEN: ${{ secrets.FB_PAGINA_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           GRAPH_VERSION: ${{ secrets.GRAPH_VERSION }}
           API_HOST: ${{ secrets.API_HOST }}
