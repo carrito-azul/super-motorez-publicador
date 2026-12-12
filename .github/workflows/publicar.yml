@@ -18,11 +18,14 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # lo ultimo al empezar, no lo que habia al lanzarlo (si dos ciclos hacen fila)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Ciclo (agendar, publicar, medir)
         env:
+          PYTHONDONTWRITEBYTECODE: "1"
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FB_PAGINA_TOKEN: ${{ secrets.FB_PAGINA_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -36,6 +39,7 @@ jobs:
         run: |
           git config user.name "publicador-super-motorez"
           git config user.email "publicador@users.noreply.github.com"
+          rm -rf nube/__pycache__   # temporales de Python: dos ciclos chocaban al guardarlos (11 dic 2026)
           git add -A .
           if ! git diff --cached --quiet; then
             git commit -m "Actualiza calendario y metricas"
