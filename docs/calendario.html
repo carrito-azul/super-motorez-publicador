@@ -249,7 +249,7 @@ Promise.all([leer(CSV), leer(CSV_META).catch(()=>""), leer(CSV_FB).catch(()=>"")
   const enApi = new Set(api.map(r=>r.carpeta));
   const meta = (tm?parseCSV(tm):[]).filter(r=>r.fecha_hora && !enApi.has(r.carpeta))
     .map(r=>({...r, estado: new Date() >= fecha(r) ? "publicado" : "pendiente", _meta:true}));
-  reels=[...api, ...meta].map(r=>({...r, tema:(r.tema||"").replace(/\s*[·:]\s*descripciones$/,""), _f:fecha(r)})).sort((a,b)=>a._f-b._f);
+  reels=[...api, ...meta].map(r=>({...r, tema:(r.tema||"").replace(/\s*[·:]\s*descripciones$/i,"").replace(/^descripciones\s*[·:]\s*/i,"").replace(/\s*\(solo Instagram\)\s*$/i,""), _f:fecha(r)})).sort((a,b)=>a._f-b._f);
   const pend=reels.filter(r=>r.estado!=="publicado").length, pub=reels.length-pend;
   estado.textContent=`${pend} programado${pend==1?"":"s"} · ${pub} publicado${pub==1?"":"s"} · actualizado ${new Date().toLocaleTimeString("es-CO",{hour:"numeric",minute:"2-digit"})}`;
   pintar();
