@@ -49,8 +49,8 @@
   .ev .t{font-size:.72rem;min-width:0}
   .ev .hora{font-weight:700}
   .ev .tema{color:var(--suave);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-  .chip{display:inline-block;font-size:.66rem;padding:1px 6px;border-radius:20px;margin-left:3px;vertical-align:1px}
-  .pendiente{background:rgba(242,179,92,.18);color:var(--dorado)}
+  .chip{display:inline-block;white-space:nowrap;font-size:.66rem;padding:1px 6px;border-radius:20px;margin-left:3px;vertical-align:1px}
+  .pendiente{background:rgba(242,179,92,.18);color:#f2b35c} .redes{margin:2px 0} .redes .chip:first-child{margin-left:0}
   .publicado{background:rgba(111,211,161,.16);color:var(--verde)}
   .error{background:rgba(255,122,122,.18);color:var(--rojo)}
   .nada{background:rgba(154,163,181,.14);color:var(--suave)}
@@ -89,8 +89,8 @@
   <div class="sub" id="estado">Cargando el calendario…</div>
 </header>
 <main>
-  <div class="leyenda"><span><span class="chip publicado">✓</span> publicado</span>
-    <span><span class="chip pendiente">⏳</span> programado (API)</span><span><span class="chip nada">Meta</span> programado en Meta Business Suite</span>
+  <div class="leyenda"><span><b>IG</b> Instagram</span><span><b>FB</b> Facebook</span><span><span class="chip publicado">✓</span> publicado</span>
+    <span><span class="chip pendiente">⏳</span> programado</span><span><span class="chip nada">–</span> no sale en esa red</span><span><span class="chip nada">Meta</span> programado en Meta Business Suite</span>
     <span><span class="chip prueba">prueba</span> reel de prueba (solo no seguidores)</span><span><span class="chip error">⚠</span> error</span></div>
   <div class="seccion">Próximos en salir</div>
   <div class="proximos" id="proximos"></div>
@@ -117,6 +117,7 @@
     <p id="detTema" style="font-weight:600"></p>
     <p id="detGancho" style="color:var(--suave)"></p>
     <p id="detDatos" style="color:var(--suave);font-size:.88rem"></p>
+    <p id="detFb" style="color:var(--suave);font-size:.88rem"></p>
     <p id="detLink"></p>
   </div>
 </dialog>
@@ -125,9 +126,11 @@
 const BASE = "https://raw.githubusercontent.com/carrito-azul/super-motorez-publicador/main/";
 const CSV = BASE + "calendario.csv";
 const CSV_META = BASE + "meta_programados.csv";   // los que se programaron a mano en Meta Business Suite (sin API)
+const CSV_FB = BASE + "facebook.csv";             // lo que ya salió en la página de Facebook
+const PY_FB = BASE + "nube/facebook.py";          // de aquí sale la lista EXCLUIR (los que no van a Facebook)
 const DIAS = ["lun","mar","mié","jue","vie","sáb","dom"];
 const ESTADOS = {pendiente:"programado", publicando:"programado", publicado:"publicado", error:"error"};
-let reels = [], vista = new Date();
+let fb = {}, fbNo = new Set(), reels = [], vista = new Date();
 
 function parseCSV(t){
   const filas=[]; let f=[], c="", q=false;
@@ -159,7 +162,22 @@ const ICONO = {programado:"⏳", publicado:"✓", error:"⚠"};
 const chip = r => {
   if (r._meta) return `<span class="chip nada" title="Programado en Meta Business Suite">Meta</span>`;
   const e = igEstado(r), cls = e==="programado"?"pendiente":e;
-  return `<span class="chip ${cls}" title="Instagram: ${e}">${ICONO[e]||e}</span>` + (r.franja==="prueba"?`<span class="chip prueba">prueba</span>`:"");
+  return `<span class="chip ${cls}" title="Instagram: ${e}">IG ${ICONO[e]||e}</span>` + (r.franja==="prueba"?`<span class="chip prueba">prueba</span>`:"");
+};
+// Facebook: mismas reglas que nube/facebook.py (los de prueba, los carruseles y los excluidos no van)
+function fbEstado(r){
+  const h = fb[r.carpeta];
+  if (h && h.estado==="publicado") return {e:"publicado", txt:"Facebook: publicado", url:/^https:\/\/www\.facebook\.com\//.test(h.detalle)?h.detalle:""};
+  if (h && h.estado==="error") return {e:"error", txt:"Facebook: no se pudo publicar"};
+  if (h && h.estado) return {e:"programado", txt:"Facebook: en proceso"};
+  if (r._meta || r.franja==="prueba" || r.franja==="carrusel" || fbNo.has(r.carpeta) || igEstado(r)==="error" || (r.estado==="publicado" && !r.ig_media_id))
+    return {e:"no", txt:"No sale en Facebook"};
+  if (r.estado==="publicado" && Date.now()-r._f > 864e5) return {e:"programado", txt:"Facebook: en la fila de los anteriores (sale uno al día)"};
+  return {e:"programado", txt:"Facebook: sale unos minutos después de Instagram"};
+}
+const chipFb = r => {
+  const f = fbEstado(r), cls = {programado:"pendiente", no:"nada"}[f.e]||f.e;
+  return `<span class="chip ${cls}" title="${f.txt}">FB ${ICONO[f.e]||"–"}</span>`;
 };
 const esc = s => (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const num = n => Number(n).toLocaleString("es-CO");
@@ -168,12 +186,14 @@ function abrir(i){
   const r=reels[i], d=r._f;
   detImg.src=portada(r); detImg.alt=r.tema;
   detCuando.textContent=`${diaLargo(d)} · ${hora(d)}`;
-  detTema.innerHTML=esc(r.tema)+" "+chip(r);
+  detTema.innerHTML=esc(r.tema)+" "+chip(r)+chipFb(r);
   detGancho.textContent=r.gancho?`Gancho: «${r.gancho}»`:"";
   detDatos.textContent=r.views_24h?`${num(r.views_24h)} vistas en 24 h · salto ${r.skip_24h} %`:
     (r.estado==="publicado"?"Esperando la medición de 24 h.":(r.motivo_hora||""));
+  const f=fbEstado(r); detFb.textContent=f.txt;
   const enlaces=[];
   if (r.permalink) enlaces.push(`<a href="${r.permalink}" target="_blank" rel="noopener">Ver en Instagram ↗</a>`);
+  if (f.url) enlaces.push(`<a href="${esc(f.url)}" target="_blank" rel="noopener">Ver en Facebook ↗</a>`);
   detLink.innerHTML=enlaces.join(" &nbsp;·&nbsp; ");
   det.showModal();
 }
@@ -191,7 +211,7 @@ function pintar(){
     const evs=(porDia[clave(d)]||[]).map(i=>{const r=reels[i];return `
       <div class="ev" onclick="abrir(${i})" title="${esc(r.tema)}">
         <div class="mini" style="${fondo(r)}"></div>
-        <div class="t"><span class="hora">${hora(r._f)}</span>${chip(r)}<div class="tema">${esc(r.tema)}</div></div>
+        <div class="t"><span class="hora">${hora(r._f)}</span><div class="redes">${chip(r)}${chipFb(r)}</div><div class="tema">${esc(r.tema)}</div></div>
       </div>`}).join("");
     h+=`<div class="${cls}"><div class="num">${d.getDate()}</div>${evs}</div>`;
   }
@@ -208,7 +228,7 @@ function pintar(){
   const fila=i=>{const r=reels[i];return `
     <a class="fila" href="#" onclick="abrir(${i});return false">
       <div class="img" style="${fondo(r)}"></div>
-      <div><div class="cuando">${diaLargo(r._f)} · ${hora(r._f)} ${chip(r)}</div>
+      <div><div class="cuando">${diaLargo(r._f)} · ${hora(r._f)} ${chip(r)}${chipFb(r)}</div>
         <div class="tema">${esc(r.tema)}</div>
         <div class="gancho">${r.gancho?"«"+esc(r.gancho)+"»":""}</div>
         <div class="datos">${r.views_24h?num(r.views_24h)+" vistas en 24 h":""}</div></div>
@@ -222,7 +242,9 @@ sig.onclick=()=>{vista=new Date(vista.getFullYear(),vista.getMonth()+1,1);pintar
 hoyBtn.onclick=()=>{vista=new Date();pintar()};
 
 const leer = u => fetch(u+"?t="+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()});
-Promise.all([leer(CSV), leer(CSV_META).catch(()=>"")]).then(([t, tm])=>{
+Promise.all([leer(CSV), leer(CSV_META).catch(()=>""), leer(CSV_FB).catch(()=>""), leer(PY_FB).catch(()=>"")]).then(([t, tm, tf, py])=>{
+  fb = Object.fromEntries((tf?parseCSV(tf):[]).map(r=>[r.carpeta, r]));
+  fbNo = new Set(((py.match(/^EXCLUIR = \{([^}]*)\}/m)||["",""])[1].match(/"[^"]+"/g)||[]).map(s=>s.slice(1,-1)));
   const api = parseCSV(t).filter(r=>r.fecha_hora);
   const enApi = new Set(api.map(r=>r.carpeta));
   const meta = (tm?parseCSV(tm):[]).filter(r=>r.fecha_hora && !enApi.has(r.carpeta))
