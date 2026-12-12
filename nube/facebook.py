@@ -8,10 +8,10 @@
 - La pagina tiene su propia llave (FB_PAGINA_TOKEN): la de Instagram (FB_PAGE_TOKEN) es de otro tipo y no se toca.
 - MODO: "" apagado | "uno" solo el primero de ORDEN (para comprobar que se ve) | "todo" normal.
 """
-import csv, json, os, time, urllib.request
+import csv, json, os, re, urllib.request
 from datetime import datetime, timedelta
 
-MODO = "uno"
+MODO = "todo"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGISTRO = os.path.join(RAIZ, "facebook.csv")
 COLS = ["carpeta", "fb_video_id", "estado", "intentos", "tipo", "fecha", "detalle"]
@@ -19,9 +19,10 @@ HORA_ANTERIORES = 12     # los anteriores, desde las 12:00 (hora Colombia)
 HORAS_NUEVO = 24         # un Reel de Instagram de menos de 24 h es "nuevo"
 MAX_INTENTOS = 3
 # El orden de los anteriores: los de aqui primero; el resto, por vistas a 24 h.
-ORDEN = ["2026-11-29-f1-desde-cero-cap-5-puntos"]
-# Ya no se entienden: el cap. 1 dice que la temporada 2026 "todavia no se acaba" (termino el 6 dic).
-EXCLUIR = {"2026-11-29-f1-desde-cero-cap-1-temporada"}
+ORDEN = ["2026-12-08-calentar-el-carro"]
+# Ya no se entienden: el cap. 1 dice que la temporada 2026 "todavia no se acaba" (termino el 6 dic) y el cap. 5 cierra
+# con "manana, en Abu Dabi" (tambien en la voz).
+EXCLUIR = {"2026-11-29-f1-desde-cero-cap-1-temporada", "2026-11-29-f1-desde-cero-cap-5-puntos"}
 
 
 def leer():
@@ -70,6 +71,11 @@ def va_a_facebook(r):
     return bool(MODO) and r.get("franja") not in ("prueba", "carrusel") and r["carpeta"] not in EXCLUIR
 
 
+def limpiar(texto):
+    """Sin la nota interna («---» y «Para copiar: ...») que algunas descripciones llevaban al final."""
+    return re.split(r"\n\s*---\s*(?:\n|$)", texto or "")[0].strip()
+
+
 def bajar(meta, r, asset_de):
     """(video, texto, copia): el video original y el texto que se publico en Instagram."""
     m = meta("GET", r["ig_media_id"], {"fields": "media_url,caption"})
@@ -77,11 +83,11 @@ def bajar(meta, r, asset_de):
     a = copia or asset_de(r["asset"])
     if a:
         with urllib.request.urlopen(a["browser_download_url"], timeout=300) as f:
-            return f.read(), m.get("caption") or "", copia
+            return f.read(), limpiar(m.get("caption")), copia
     if not m.get("media_url"):
         raise RuntimeError("Instagram no entrego el video")
     with urllib.request.urlopen(m["media_url"], timeout=300) as f:
-        return f.read(), m.get("caption") or "", None
+        return f.read(), limpiar(m.get("caption")), None
 
 
 def ya_esta(meta, pagina, texto):
