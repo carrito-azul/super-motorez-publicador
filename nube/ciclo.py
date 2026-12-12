@@ -46,7 +46,7 @@ DESFASE_MAX_MIN = 45        # si salio mas tarde que esto respecto a su franja, 
 COLS = ["id", "fecha_hora", "carpeta", "asset", "tema", "gancho", "aprobado", "estado", "ig_media_id", "permalink",
         "detectado", "franja", "motivo_hora", "publicado_real", "views_24h", "reach_24h", "skip_24h", "watch_24h_s",
         "yt_video_id", "yt_estado", "intentos"]
-ENV = {k: os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "IG_USER_ID", "GRAPH_VERSION", "API_HOST", "GH_TOKEN", "GH_REPO",
+ENV = {k: os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "FB_PAGINA_TOKEN", "FB_PAGE_ID", "IG_USER_ID", "GRAPH_VERSION", "API_HOST", "GH_TOKEN", "GH_REPO",
                                           "GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "YT_REFRESH_TOKEN")}
 HIST_YT = os.path.join(RAIZ, "historico_youtube.csv")
 # Se pone en True cuando YouTube apruebe la auditoria (antes, todo lo subido por API queda privado para siempre)
@@ -89,6 +89,15 @@ def meta(metodo, ruta, params=None):
     params = dict(params or {}, access_token=ENV["FB_PAGE_TOKEN"])
     # Super Motorez usa el inicio de sesion de Instagram (no tiene pagina de Facebook): API_HOST = graph.instagram.com
     base = f"https://{ENV['API_HOST'] or 'graph.facebook.com'}/{ENV['GRAPH_VERSION'] or 'v25.0'}/{ruta}"
+    if metodo == "GET":
+        return http("GET", base + "?" + urllib.parse.urlencode(params))
+    return http("POST", base, params)
+
+
+def pagina(metodo, ruta, params=None):
+    """Como meta(), pero con la llave de la pagina de Facebook (nube/facebook.py)."""
+    params = dict(params or {}, access_token=ENV["FB_PAGINA_TOKEN"])
+    base = f"https://graph.facebook.com/{ENV['GRAPH_VERSION'] or 'v25.0'}/{ruta}"
     if metodo == "GET":
         return http("GET", base + "?" + urllib.parse.urlencode(params))
     return http("POST", base, params)
@@ -423,6 +432,10 @@ def borrar_assets(r, a=None, portada=None):
     if a is None:
         a = asset_de(r["asset"])
         portada = asset_de(r["asset"].rsplit(".", 1)[0] + ".jpg")
+    from facebook import va_a_facebook
+    if a and va_a_facebook(r):  # el original espera a Facebook con otro nombre; alli se borra
+        github("PATCH", f"/releases/assets/{a['id']}", {"name": "fb-" + a["name"]})
+        a = None
     for x in (a, portada):
         if x:
             github("DELETE", f"/releases/assets/{x['id']}")
@@ -1036,6 +1049,12 @@ def registrar_seguidores():
         w.writerow([ahora().strftime("%Y-%m-%d %H:%M"), n])
 
 
+def facebook_pagina():
+    """Los mismos Reels en la pagina de Facebook (nube/facebook.py, 11 dic 2026; apagado mientras MODO = "")."""
+    from facebook import publicar_facebook
+    publicar_facebook(leer_cal(), meta, pagina, http, ENV, log, alerta, ahora(), asset_de, github)
+
+
 def main():
     if os.path.exists(ALERTA):
         os.remove(ALERTA)
@@ -1046,7 +1065,7 @@ def main():
                 guardar_cal(filas)
         except Exception as e:
             log(f"ERROR en {paso.__name__}: {type(e).__name__}: {e}")
-    for diario in (registrar_seguidores, metricas_diarias, escribir_rendimiento):
+    for diario in (facebook_pagina, registrar_seguidores, metricas_diarias, escribir_rendimiento):
         try:
             diario()
         except Exception as e:
