@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-14 20:31 · Videos medidos: 13 · Con dato de 24 h: 12 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-14 21:45 · Videos medidos: 13 · Con dato de 24 h: 12 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-11-verstappen-en-daytona-por-que-el-campeon` con 29.156 reproducciones (medición 24h). Gancho: «¿Por qué Verstappen se mete a una carrera de 24 horas?».
@@ -25,7 +25,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-` | 12-11 20:30 | contradiccion_con_numero | 40 s | 1.376 | 36 % | 38 % | 0.9 | 2.6 | 1.397 vistas (72h) |
 | `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` | 12-12 20:30 | afirmacion_contraria | 37 s | 4.228 | 29 % | 45 % | 3.6 | 4.9 | 4.228 vistas (24h) |
 | `2026-12-11-verstappen-en-daytona-por-que-el-campeon` | 12-13 20:30 | pregunta_directa | 44 s | 29.156 | 25 % | 50 % | 6.6 | 10.4 | 29.156 vistas (24h) |
-| `2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el-` | 12-14 20:31 | dato_impactante | 46 s | — | — | — | — | — | — vistas (—) |
+| `2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el-` | 12-14 20:31 | dato_impactante | 46 s | — | — | — | — | — | 1.506 vistas (1h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
