@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-14 23:45 · Videos medidos: 13 · Con dato de 24 h: 12 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-15 20:31 · Videos medidos: 14 · Con dato de 24 h: 13 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-11-verstappen-en-daytona-por-que-el-campeon` con 29.156 reproducciones (medición 24h). Gancho: «¿Por qué Verstappen se mete a una carrera de 24 horas?».
@@ -19,13 +19,14 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-06-verstappen-gano-abu-dabi-con-el-auto-cay` 🧪 | 12-07 09:01 | paradoja | 68 s | 3.988 | 26 % | 46 % | 6.9 | 10.4 | 4.051 vistas (7d) |
 | `2026-12-06-verstappen-hook-b` 🧪 | 12-07 15:01 | promesa_cumplida | 70 s | 147 | 36 % | 31 % | 7.7 | 0.0 | 147 vistas (7d) |
 | `2026-12-06-verstappen-ganador` | 12-07 20:31 | paradoja | 68 s | 1.863 | 28 % | 43 % | 15.5 | 13.6 | 1.925 vistas (7d) |
-| `2026-12-07-f1-desde-cero-cap-2-fin-de-semana` | 12-08 20:31 | paradoja | 71 s | 2.275 | 29 % | 42 % | 3.6 | 11.9 | 2.316 vistas (72h) |
+| `2026-12-07-f1-desde-cero-cap-2-fin-de-semana` | 12-08 20:31 | paradoja | 71 s | 2.275 | 29 % | 42 % | 3.6 | 11.9 | 2.400 vistas (7d) |
 | `2026-12-08-calentar-el-carro` | 12-09 20:31 | pregunta_directa | 46 s | 2.325 | 42 % | 33 % | 1.5 | 4.4 | 2.342 vistas (72h) |
 | `2026-12-08-la-f1-desde-cero-cap-3-para-que-sirven-l` | 12-10 20:31 | paradoja | 60 s | 1.426 | 38 % | 26 % | 1.6 | 5.6 | 1.447 vistas (72h) |
 | `2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-` | 12-11 20:30 | contradiccion_con_numero | 40 s | 1.376 | 36 % | 38 % | 0.9 | 2.6 | 1.397 vistas (72h) |
-| `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` | 12-12 20:30 | afirmacion_contraria | 37 s | 4.228 | 29 % | 45 % | 3.6 | 4.9 | 4.228 vistas (24h) |
+| `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` | 12-12 20:30 | afirmacion_contraria | 37 s | 4.228 | 29 % | 45 % | 3.6 | 4.9 | 4.529 vistas (72h) |
 | `2026-12-11-verstappen-en-daytona-por-que-el-campeon` | 12-13 20:30 | pregunta_directa | 44 s | 29.156 | 25 % | 50 % | 6.6 | 10.4 | 29.156 vistas (24h) |
-| `2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el-` | 12-14 20:31 | dato_impactante | 46 s | — | — | — | — | — | 2.753 vistas (3h) |
+| `2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el-` | 12-14 20:31 | dato_impactante | 46 s | 4.138 | 21 % | 60 % | 0.3 | 2.7 | 4.138 vistas (24h) |
+| `2026-12-15-el-volante-de-un-f1-cuesta-mas-que-un-au` | 12-15 20:30 | afirmacion_contraria | 49 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -49,6 +50,7 @@ Hipótesis (14 nov 2026, con 5 videos): para llegar lejos un video tiene que pas
 | `2026-12-08-wec-por-que-un-auto-aguanta-24-horas-si-` | 🟡 36 % | 🟡 38 % | 🔴 0.9 | 1.376 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` | 🟢 29 % | 🟡 45 % | 🟡 3.6 | 4.228 | puerta 2 → la montaña rusa (`guia/guion.md`): curvas cada ~5 s, primera respuesta a la mitad |
 | `2026-12-11-verstappen-en-daytona-por-que-el-campeon` | 🟢 25 % | 🟢 50 % | 🟢 6.6 | 29.156 | **pasó las tres** |
+| `2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el-` | 🟢 21 % | 🟢 60 % | 🔴 0.3 | 4.138 | puerta 3 → la fórmula de compartidos (`guia/guion.md`): las 3 preguntas antes de escribir |
 
 ## Qué decisión funciona mejor
 
@@ -58,19 +60,20 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
+| dato_impactante | 1 | 4.138 | 21 % | 60 % | 0.3 | pista (1 video) |
 | afirmacion_contraria | 1 | 4.228 | 29 % | 45 % | 3.6 | pista (1 video) |
 | paradoja | 7 | 2.827 | 30 % | 39 % | 5.5 | tendencia |
 | pregunta_directa | 2 | 15.740 | 34 % | 42 % | 4.0 | pista |
 | promesa_cumplida | 1 | 147 | 36 % | 31 % | 7.7 | pista (1 video) |
 | contradiccion_con_numero | 1 | 1.376 | 36 % | 38 % | 0.9 | pista (1 video) |
 
-Sin datos todavía: reto_al_espectador, dato_impactante, imagina, historia, promesa.
+Sin datos todavía: reto_al_espectador, imagina, historia, promesa.
 
 **Emoción principal**
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| asombro | 3 | 1.999 | 30 % | 40 % | 10.0 | tendencia |
+| asombro | 4 | 2.534 | 28 % | 45 % | 7.6 | tendencia |
 | curiosidad | 8 | 6.087 | 31 % | 40 % | 3.4 | tendencia |
 | sorpresa | 1 | 2.325 | 42 % | 33 % | 1.5 | pista (1 video) |
 
@@ -78,7 +81,7 @@ Sin datos todavía: reto_al_espectador, dato_impactante, imagina, historia, prom
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| pilotos | 1 | 29.156 | 25 % | 50 % | 6.6 | pista (1 video) |
+| pilotos | 2 | 16.647 | 23 % | 55 % | 3.4 | pista |
 | actualidad_carrera | 3 | 1.999 | 30 % | 40 % | 10.0 | tendencia |
 | educativo_serie_f1_desde_cero | 5 | 2.788 | 31 % | 37 % | 3.3 | tendencia |
 | tecnico_motor | 2 | 2.802 | 33 % | 42 % | 2.2 | pista |
@@ -90,7 +93,7 @@ Sin datos todavía: reto_al_espectador, dato_impactante, imagina, historia, prom
 |---|---|---|---|---|---|---|
 | llamado_seguir | 2 | 16.692 | 27 % | 48 % | 5.1 | pista |
 | llamado_guardar | 3 | 3.412 | 30 % | 39 % | 3.7 | tendencia |
-| llamado_enviar | 7 | 1.914 | 34 % | 37 % | 5.4 | tendencia |
+| llamado_enviar | 8 | 2.192 | 32 % | 40 % | 4.8 | tendencia |
 
 Sin datos todavía: pregunta, reflexion, llamado_comentar.
 
@@ -98,12 +101,13 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| sin relato | 12 | 4.752 | 32 % | 39 % | 4.9 | regla |
+| sin relato | 13 | 4.705 | 31 % | 41 % | 4.6 | regla |
 
 **Estilo visual**
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
+| CODE ART 3D: pista de noche, cabina con el piloto de frente, medidor de la gota, bota transparente con agua azul, boxes; cámara siempre en movimiento | 1 | 4.138 | 21 % | 60 % | 0.3 | pista (1 video) |
 | CODE ART 2D: Spa bajo la lluvia desde arriba, tablas de puntos, el reglamento, columnas de podio | 1 | 4.196 | 24 % | 47 % | 1.7 | pista (1 video) |
 | CODE ART 3D (el primero en 3D de verdad): Daytona de noche con un reloj de 24 h, boxes, casa rodante al atardecer, la copa en estudio, Nürburgring con niebla, el simulador; cámara siempre en movimiento | 1 | 29.156 | 25 % | 50 % | 6.6 | pista (1 video) |
 | CODE ART 2D: F1 de noche desde arriba con hielo (el motivo del parque cerrado), el box, el cronómetro y la lista de la clasificación, la parrilla, la pared de cámaras; transición en cada corte, motores variados | 1 | 2.275 | 29 % | 42 % | 3.6 | pista (1 video) |
@@ -121,7 +125,7 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 |---|---|---|---|---|---|---|
 | menos de 40 s | 1 | 4.228 | 29 % | 45 % | 3.6 | pista (1 video) |
 | más de 60 s | 8 | 2.492 | 31 % | 38 % | 5.8 | tendencia |
-| 40-50 s | 3 | 10.952 | 34 % | 40 % | 3.0 | tendencia |
+| 40-50 s | 4 | 9.249 | 31 % | 45 % | 2.3 | tendencia |
 
 **Tema universal (pruebas que pasa, de 4)**
 
@@ -130,10 +134,10 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 | 4 | 1 | 2.325 | 42 % | 33 % | 1.5 | pista (1 video) |
 
 ## Para el siguiente guion
-- **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-11-29-f1-desde-cero-cap-5-puntos` (paradoja: «En 2021 dieron puntos por una carrera… en la que nadie adelantó.», salto 24 %). Mantén su forma salvo en la variable que se pruebe.
+- **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el-` (dato_impactante: «Este piloto se hace pipí… y no puede parar el auto.», salto 21 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (reto_al_espectador), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-12-15-alonso-al-dakar-2027` prueba pregunta_directa; `2026-12-15-el-volante-de-un-f1-cuesta-mas-que-un-au` prueba afirmacion_contraria; `2026-12-15-tres-bombas-de-la-f1` prueba promesa. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el- (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Ya en cola (aún no publicados):** `2026-12-15-alonso-al-dakar-2027` prueba pregunta_directa; `2026-12-15-tres-bombas-de-la-f1` prueba promesa. No repitas esas pruebas.
+- **Esperando datos:** 2026-12-15-el-volante-de-un-f1-cuesta-mas-que-un-au (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
