@@ -6,7 +6,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-11-verstappen-en-daytona-por-que-el-campeon` con 29.156 reproducciones (medición 24h). Gancho: «¿Por qué Verstappen se mete a una carrera de 24 horas?».
-- **Línea base (Reels de 2026 antes del sistema, 30):** mediana 2.393 reproducciones, salto 31 %, 24.6 s de reproducción media; el mejor llegó a 64.943.
+- **Línea base (Reels de 2026 antes del sistema, 31):** mediana 2.409 reproducciones, salto 30 %, 24.6 s de reproducción media; el mejor llegó a 66.169.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
 ## Cada video
