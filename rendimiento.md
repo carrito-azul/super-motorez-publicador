@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-18 21:45 · Videos medidos: 17 · Con dato de 24 h: 16 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-18 23:45 · Videos medidos: 17 · Con dato de 24 h: 16 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-11-verstappen-en-daytona-por-que-el-campeon` con 68.034 reproducciones (medición 72h). Gancho: «¿Por qué Verstappen se mete a una carrera de 24 horas?».
@@ -29,7 +29,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-15-el-volante-de-un-f1-cuesta-mas-que-un-au` | 12-15 20:30 | afirmacion_contraria | 49 s | 1.510 | 26 % | 44 % | 2.4 | 3.2 | 1.530 vistas (72h) |
 | `2026-12-15-tres-bombas-de-la-f1` | 12-16 20:31 | promesa | 28 s | 280 | 47 % | 52 % | 0.0 | 5.2 | 280 vistas (24h) |
 | `2026-12-15-alonso-al-dakar-2027` | 12-17 20:31 | pregunta_directa | 44 s | 14.853 | 23 % | 54 % | 4.2 | 7.7 | 14.853 vistas (24h) |
-| `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` | 12-18 20:31 | pregunta_directa | 49 s | — | — | — | — | — | 1.739 vistas (1h) |
+| `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` | 12-18 20:31 | pregunta_directa | 49 s | — | — | — | — | — | 14.408 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
