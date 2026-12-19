@@ -151,7 +151,7 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el-` (dato_impactante: «Este piloto se hace pipí… y no puede parar el auto.», salto 21 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (imagina), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-12-19-checo-perez-cero-puntos-y-contrato-hasta` prueba reto_al_espectador. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-12-19-checo-perez-cero-puntos-y-contrato-hasta` prueba reto_al_espectador; `2026-12-19-como-un-chico-de-20-anos-le-gano-el-camp` prueba pregunta_directa. No repitas esas pruebas.
 - **Esperando datos:** 2026-12-18-por-que-verstappen-lloro-en-plena-entrev (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
