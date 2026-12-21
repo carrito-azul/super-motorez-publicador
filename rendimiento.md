@@ -6,7 +6,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` con 161.778 reproducciones (medición 24h). Gancho: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?».
-- **Línea base (Reels de 2026 antes del sistema, 35):** mediana 2.443 reproducciones, salto 30 %, 23.9 s de reproducción media; el mejor llegó a 176.311.
+- **Línea base (Reels de 2026 antes del sistema, 36):** mediana 2.446 reproducciones, salto 30 %, 23.5 s de reproducción media; el mejor llegó a 184.660.
 - **Metas por video** (referencia general hasta tener datos propios): salto < 40 %, retención > 50 % del video, ≥ 5 compartidos y ≥ 10 guardados por cada 1.000 cuentas alcanzadas. Los compartidos son lo que más empuja a no seguidores.
 
 ## Cada video
