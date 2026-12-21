@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-20 21:45 · Videos medidos: 19 · Con dato de 24 h: 18 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-20 23:45 · Videos medidos: 19 · Con dato de 24 h: 18 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` con 161.778 reproducciones (medición 24h). Gancho: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?».
@@ -31,7 +31,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-15-alonso-al-dakar-2027` | 12-17 20:31 | pregunta_directa | 44 s | 14.853 | 23 % | 54 % | 4.2 | 7.7 | 17.317 vistas (72h) |
 | `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` | 12-18 20:31 | pregunta_directa | 49 s | 161.778 | 20 % | 59 % | 7.3 | 5.9 | 161.778 vistas (24h) |
 | `2026-12-19-checo-perez-cero-puntos-y-contrato-hasta` | 12-19 20:31 | reto_al_espectador | 48 s | 8.685 | 22 % | 48 % | 2.4 | 5.7 | 8.685 vistas (24h) |
-| `2026-12-19-como-un-chico-de-20-anos-le-gano-el-camp` | 12-20 20:31 | pregunta_directa | 50 s | — | — | — | — | — | 368 vistas (1h) |
+| `2026-12-19-como-un-chico-de-20-anos-le-gano-el-camp` | 12-20 20:31 | pregunta_directa | 50 s | — | — | — | — | — | 1.273 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
