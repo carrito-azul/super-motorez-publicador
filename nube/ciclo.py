@@ -38,6 +38,7 @@ PRUEBA_MAX_DIA = 2
 APARTE = (CARRUSEL, PRUEBA)  # franjas que no son el Reel diario
 ANTICIPACION_MIN_HORAS = 1  # un video nuevo no se publica antes de 1 h
 MAX_INTENTOS = 3            # si Instagram falla, se reintenta en los ciclos siguientes (cada 15 min) hasta 3 veces
+HORAS_INSISTIR = 3          # ...y mas veces mientras no pasen 3 h de su hora (21 dic 2026: la cuenta no respondio de 20:00 a 21:40)
 ALERTA = "/tmp/supermotorez_alerta.txt"  # si existe al terminar, el workflow falla y GitHub manda un correo
 HITOS = [(1, "1h"), (3, "3h"), (24, "24h"), (72, "72h"), (168, "7d")]  # cuando se mide cada Reel
 DESFASE_MAX_MIN = 45        # si salio mas tarde que esto respecto a su franja, no cuenta para aprender horarios
@@ -464,6 +465,13 @@ def ya_publicado(r):
     return None, None
 
 
+def sigue_insistiendo(r, e):
+    """Una caida de Instagram se espera; un video rechazado o que no esta en GitHub no se arregla esperando."""
+    if str(e).startswith(("Instagram rechazo", "No esta el video")):
+        return False
+    return ahora() - datetime.strptime(r["fecha_hora"], "%Y-%m-%d %H:%M") < timedelta(hours=HORAS_INSISTIR)
+
+
 def publicar_vencidos(filas):
     for r in filas:
         if r["estado"] == "publicando":  # una ejecucion anterior se corto: se comprueba en Instagram antes de reintentar
@@ -487,7 +495,7 @@ def publicar_vencidos(filas):
         except Exception as e:
             n = int(r.get("intentos") or 0) + 1
             r["intentos"] = n
-            if n < MAX_INTENTOS:
+            if n < MAX_INTENTOS or sigue_insistiendo(r, e):
                 r["estado"] = "pendiente"
                 log(f"ERROR publicando {r['carpeta']} (intento {n} de {MAX_INTENTOS}); se reintenta en el proximo ciclo: {e}")
             else:
