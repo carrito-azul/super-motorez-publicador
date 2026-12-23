@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-22 22:00 · Videos medidos: 21 · Con dato de 24 h: 20 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-22 23:45 · Videos medidos: 21 · Con dato de 24 h: 20 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` con 187.054 reproducciones (medición 72h). Gancho: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?».
@@ -33,7 +33,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-19-checo-perez-cero-puntos-y-contrato-hasta` | 12-19 20:31 | reto_al_espectador | 48 s | 8.685 | 22 % | 48 % | 2.4 | 5.7 | 9.954 vistas (72h) |
 | `2026-12-19-como-un-chico-de-20-anos-le-gano-el-camp` | 12-20 20:31 | pregunta_directa | 50 s | 1.365 | 29 % | 32 % | 1.7 | 3.4 | 1.365 vistas (24h) |
 | `2026-12-19-que-va-a-pasar-con-hamilton-ahora-que-su` | 12-21 21:52 ⚠ | pregunta_directa | 47 s | 2.061 | 28 % | 44 % | 1.7 | 5.1 | 2.061 vistas (24h) |
-| `2026-12-22-por-que-el-papa-de-verstappen-lo-dejo-en` | 12-22 20:31 | pregunta_directa | 54 s | — | — | — | — | — | 1.472 vistas (1h) |
+| `2026-12-22-por-que-el-papa-de-verstappen-lo-dejo-en` | 12-22 20:31 | pregunta_directa | 54 s | — | — | — | — | — | 3.617 vistas (3h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
