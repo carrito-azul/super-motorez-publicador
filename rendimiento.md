@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-22 01:00 · Videos medidos: 20 · Con dato de 24 h: 19 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-22 20:31 · Videos medidos: 21 · Con dato de 24 h: 19 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` con 187.054 reproducciones (medición 72h). Gancho: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?».
@@ -26,13 +26,14 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-11-por-que-los-f1-botan-chispas-que-ve-el-a` | 12-12 20:30 | afirmacion_contraria | 37 s | 4.228 | 29 % | 45 % | 3.6 | 4.9 | 4.678 vistas (7d) |
 | `2026-12-11-verstappen-en-daytona-por-que-el-campeon` | 12-13 20:30 | pregunta_directa | 44 s | 29.156 | 25 % | 50 % | 6.6 | 10.4 | 82.963 vistas (7d) |
 | `2026-12-14-por-que-los-pilotos-se-hacen-pipi-en-el-` | 12-14 20:31 | dato_impactante | 46 s | 4.138 | 21 % | 60 % | 0.3 | 2.7 | 4.337 vistas (7d) |
-| `2026-12-15-el-volante-de-un-f1-cuesta-mas-que-un-au` | 12-15 20:30 | afirmacion_contraria | 49 s | 1.510 | 26 % | 44 % | 2.4 | 3.2 | 1.530 vistas (72h) |
+| `2026-12-15-el-volante-de-un-f1-cuesta-mas-que-un-au` | 12-15 20:30 | afirmacion_contraria | 49 s | 1.510 | 26 % | 44 % | 2.4 | 3.2 | 1.564 vistas (7d) |
 | `2026-12-15-tres-bombas-de-la-f1` | 12-16 20:31 | promesa | 28 s | 280 | 47 % | 52 % | 0.0 | 5.2 | 307 vistas (72h) |
 | `2026-12-15-alonso-al-dakar-2027` | 12-17 20:31 | pregunta_directa | 44 s | 14.853 | 23 % | 54 % | 4.2 | 7.7 | 17.317 vistas (72h) |
 | `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` | 12-18 20:31 | pregunta_directa | 49 s | 161.778 | 20 % | 59 % | 7.3 | 5.9 | 187.054 vistas (72h) |
-| `2026-12-19-checo-perez-cero-puntos-y-contrato-hasta` | 12-19 20:31 | reto_al_espectador | 48 s | 8.685 | 22 % | 48 % | 2.4 | 5.7 | 8.685 vistas (24h) |
+| `2026-12-19-checo-perez-cero-puntos-y-contrato-hasta` | 12-19 20:31 | reto_al_espectador | 48 s | 8.685 | 22 % | 48 % | 2.4 | 5.7 | 9.954 vistas (72h) |
 | `2026-12-19-como-un-chico-de-20-anos-le-gano-el-camp` | 12-20 20:31 | pregunta_directa | 50 s | 1.365 | 29 % | 32 % | 1.7 | 3.4 | 1.365 vistas (24h) |
 | `2026-12-19-que-va-a-pasar-con-hamilton-ahora-que-su` | 12-21 21:52 ⚠ | pregunta_directa | 47 s | — | — | — | — | — | 1.471 vistas (3h) |
+| `2026-12-22-por-que-el-papa-de-verstappen-lo-dejo-en` | 12-22 20:31 | pregunta_directa | 54 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -165,8 +166,8 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` (pregunta_directa: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?», salto 20 %). Mantén su forma salvo en la variable que se pruebe.
 - **Experimento sugerido:** un tipo de gancho aún sin probar (imagina), manteniendo lo demás como el mejor video. Una sola variable por video: si cambian varias, no se sabe qué funcionó.
-- **Ya en cola (aún no publicados):** `2026-12-22-por-que-el-papa-de-verstappen-lo-dejo-en` prueba pregunta_directa; `2026-12-23-por-que-el-papa-de-colapinto-vendio-su-c` prueba pregunta_directa. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-19-que-va-a-pasar-con-hamilton-ahora-que-su (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Ya en cola (aún no publicados):** `2026-12-23-por-que-el-papa-de-colapinto-vendio-su-c` prueba pregunta_directa. No repitas esas pruebas.
+- **Esperando datos:** 2026-12-19-que-va-a-pasar-con-hamilton-ahora-que-su, 2026-12-22-por-que-el-papa-de-verstappen-lo-dejo-en (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
