@@ -180,6 +180,7 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` (pregunta_directa: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?», salto 20 %). Mantén su forma salvo en la variable que se pruebe.
+- **Ya en cola (aún no publicados):** `2026-12-26-el-volante-que-tiembla-a-cien` prueba sintoma_con_paradoja. No repitas esas pruebas.
 - **Esperando datos:** 2026-12-24-suzuka-2005-anime (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
