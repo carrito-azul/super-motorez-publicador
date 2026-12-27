@@ -19,7 +19,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 # Para el creador: preguntas de datos, criticas, quejas, negocio, insultos, temas delicados
 NO_AUTO = re.compile(r"precio|cu[aá]nto|cobra|vend[eoi]|compra|colabora|promo|publicidad|negocio|contrat|link|enlace|whatsapp|"
                      r"mentira|fals[oa]|fake|error|equivocad|incorrect|corrig|copiad|rob[oa]ste|robas|plagio|"
-                     r"basura|asco|odio|idiota|est[uú]pid|mierda|puto|pendej|malo\b|aburrid|p[eé]simo|horrible|fraude|"
+                     r"basura|asco|\bodio|idiota|est[uú]pid|mierda|puto|pendej|malo\b|aburrid|p[eé]simo|horrible|fraude|"
                      r"muri[oó]|muerte|falleci|accidente|hospital|suicid|violaci|abus|amenaz|"
                      r"\bia\b|inteligencia artificial|robot|voz (de )?(ia|rob)|sonido|audio|no se escucha|no se entiende|"
                      r"llor[oó]n|sobrevalor|tramp|mediocre|in[uú]til|fracas|vendid|payas", re.I)
