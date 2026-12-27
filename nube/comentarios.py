@@ -63,10 +63,53 @@ RESPUESTAS = {
 }
 
 
-def decidir(texto, usadas=()):
+VIP = {"tomcra223"}  # fan numero 1: casi siempre comenta "pole", "videaso", "p2", "ya somos 800"...
+
+VIP_RESPUESTAS = {
+    "hito": ["¡Y subiendo! 🚀 Esto es gracias a ti 🫡", "¡Qué hinchada! 🎉🏁 Vamos por más", "¡Así se hace comunidad! 🙌🏁 Gracias por empujar",
+             "¡Vamos por los mil! 🏆🔥 Y tú, en primera fila", "¡Cada número lo hacen ustedes! 🫡🏎️", "¡La parrilla se llena! 🏁🎉 Gracias, crack",
+             "¡Esto crece por gente como tú! 🙌🔥", "¡Ya se siente la hinchada! 🏁🎉"],
+    "pole": ["¡Pole confirmada! 🏁🫡", "¡Siempre en primera fila! 🏁🫡", "¡Pole para ti! 🏆🏁", "¡Llegaste en pole! 🏁🔥 Gracias por estar siempre",
+             "¡Parrilla de salida, primera fila! 🏁🫡", "¡Vuelta rápida de la fidelidad! 🏎️🫡", "¡Pole y vuelta rápida! 🏁⏱️🔥",
+             "¡Primero en la meta de los comentarios! 🏁🏆", "¡Eso es llegar con el motor caliente! 🔥🏁", "¡Pole, como siempre! 🫡🏎️",
+             "¡Cronómetro en mano, y primero otra vez! ⏱️🏁", "¡Sales primero, como siempre! 🏁🫡"],
+    "podio": ["¡Podio asegurado! 🥈🫡 La pole la tenemos en la mira", "¡El podio va y viene, la constancia no! 🫡🏁",
+              "¡Sin pole pero con la vuelta rápida de la fidelidad! 😄🫡", "¡Mañana la pole es tuya! 🏁🔥", "¡Lo que cuenta es llegar! 🫡🏎️",
+              "¡En el podio también se celebra! 🥂🏁", "¡Por centésimas! ⏱️😄 La próxima es tuya", "¡Presente y en el podio! 🫡🏆"],
+    "elogio": ["¡Gracias por la fe de siempre! 🫡 Aquí seguimos a fondo 🏁", "¡Gracias, crack! 🫡 Vienen más 🏁", "¡Con fans así se acelera! 🙌🏎️",
+               "¡Eso motiva! 🔥 A seguir acelerando 🏁", "¡Gracias por no fallar nunca! 🫡🏁", "¡Tú sí que sabes de estreno! 🎬🫡",
+               "¡Función de estreno con asistencia perfecta! 🎬🫡", "¡Gracias, fan número uno! 🏆🏁", "Se agradece mucho 🙌🏁 Todavía falta lo mejor"],
+    "otro": ["¡Gracias, crack! 🫡🏁", "¡Siempre presente! 🙌🏁", "¡Tú nunca falta! 🫡🏎️", "¡A fondo contigo! 🏁🔥", "¡Gracias por estar siempre! 🫡",
+             "¡Así se hace! 🏁🙌", "¡Fan número uno! 🏆🫡", "¡Con esa hinchada, se llega! 🙌🏁"],
+}
+
+
+def decidir_vip(t, usadas):
+    """Para el fan numero 1: casi todo se responde, salvo preguntas de datos, correcciones y criticas."""
+    if NO_AUTO.search(t) or len(t) > 160:
+        return "creador", None
+    if ("?" in t or "¿" in t) and not POLE.search(t):
+        return "creador", None
+    if re.search(r"sin (la )?(pole|podio)|ganaron|me gan|\bp[23]\b|podio|segundo|tercero", t, re.I):
+        cat = "podio"
+    elif re.search(r"somos \d+|ya \d{3,}|\b\d{3,4}\b|mil\b", t, re.I):
+        cat = "hito"
+    elif re.search(r"\bpole\b|\bp1\b|primero|primera|presente|lleg[uéeo]+ tarde|me demor", t, re.I):
+        cat = "pole"
+    elif ELOGIO.search(t) or CORAZON.search(t):
+        cat = "elogio"
+    else:
+        cat = "otro"
+    libres = [r for r in VIP_RESPUESTAS[cat] if r not in usadas]
+    return "vip_" + cat, random.choice(libres or VIP_RESPUESTAS[cat])
+
+
+def decidir(texto, usadas=(), quien=""):
     """Devuelve (categoria, respuesta). Respuesta None = se deja para el creador."""
     t = (texto or "").strip()
     sin = re.sub(r"@[\w.]+", "", t).strip()
+    if t and quien.lower() in VIP:
+        return decidir_vip(t, usadas)
     if not t:
         cat = "sin_texto"
     elif NO_AUTO.search(t) or len(t) > 90 or (("?" in t or "¿" in t) and not (POLE.search(t) and len(t) <= 40)):
@@ -141,17 +184,18 @@ def main(env):
             # respuestas viejas hechas a mano desde la web: un comentario suelto de la cuenta que menciona al usuario
             if any(re.search("@" + re.escape(quien) + r"(?![\w.]*\w)", t, re.I) for t in mios):
                 continue
-            pendientes.append((c["id"], c.get("text") or "", c["timestamp"]))
+            pendientes.append((c["id"], c.get("text") or "", c["timestamp"], quien))
     hechos = creador = 0
-    for cid, texto, fecha in sorted(pendientes, key=lambda x: x[2]):
+    # primero los del fan numero 1, luego el resto por orden de llegada
+    for cid, texto, fecha, quien in sorted(pendientes, key=lambda x: (x[3].lower() not in VIP, x[2])):
         if edad(fecha) > timedelta(days=DIAS):
             continue
-        cat, resp = decidir(texto, usadas)
+        cat, resp = decidir(texto, usadas, quien)
         if resp is None:
             creador += 1
             continue
-        if hechos >= MAX_POR_VUELTA:
-            break
+        if hechos >= MAX_POR_VUELTA and quien.lower() not in VIP:
+            continue
         if PRUEBA:
             print(f"[prueba] {cat} -> {resp}")
         else:
