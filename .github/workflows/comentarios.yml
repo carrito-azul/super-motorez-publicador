@@ -1,0 +1,39 @@
+name: Responder comentarios
+
+# El "schedule" de GitHub casi no se cumple. Se engancha a "Publicar Reels" (cada 15 min) y hace dos pasadas:
+# al empezar y 7,5 min despues. Para pausarlo: Actions > Responder comentarios > "..." > Disable workflow.
+on:
+  workflow_run:
+    workflows: ["Publicar Reels"]
+    types: [requested]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comentarios
+  cancel-in-progress: false
+
+jobs:
+  comentarios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Responder comentarios
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GRAPH_VERSION: ${{ secrets.GRAPH_VERSION }}
+          API_HOST: ${{ secrets.API_HOST }}
+        run: |
+          r=0
+          python nube/comentarios.py || r=1
+          sleep 450
+          python nube/comentarios.py || r=1
+          exit $r
