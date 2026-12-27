@@ -1,7 +1,10 @@
 """Vigilante de comentarios de Instagram de Super Motorez, en la nube (cada ~7,5 min, comentarios.yml).
-Contesta los sencillos con respuestas fijas de su tono; lo demas (preguntas, datos, criticas, negocios) se deja sin
-contestar para el creador. Pedido el 27 dic 2026, copiando el vigilante de Caminos Divinos.
+Contesta los sencillos con respuestas de su tono; lo demas (preguntas, datos, correcciones, criticas, negocios) se deja
+sin contestar para el creador. Pedido el 27 dic 2026, copiando el vigilante de Caminos Divinos.
 
+- Sin respuestas genericas ni repetidas: cada categoria tiene decenas de frases (muchas se arman combinando una
+  apertura y un cierre) y nunca se elige una que la cuenta ya haya usado en los ultimos comentarios.
+- Lo gracioso se contesta con humor; los comentarios de solo emoji se contestan con el mismo emoji.
 - No guarda estado: un comentario esta atendido si ya tiene respuesta de la cuenta.
 - Solo comentarios principales: nunca contesta dentro de un hilo (evita el "gracias" / "de nada" sin fin).
 - El repositorio es PUBLICO: nunca se imprime quien escribio ni que dijo, solo cuentas.
@@ -12,11 +15,12 @@ from datetime import datetime, timedelta, timezone
 
 YO = "super_motorez"
 DIAS = 7             # no se contestan comentarios mas viejos
-MAX_POR_VUELTA = 15  # tope por vuelta, para no parecer spam
+MAX_POR_VUELTA = 15  # tope por vuelta, para no parecer spam (el fan numero 1 no cuenta)
 PRUEBA = os.environ.get("SOLO_PRUEBA") == "1"
 AQUI = os.path.dirname(os.path.abspath(__file__))
+VIP = {"tomcra223"}  # fan numero 1: casi siempre comenta "pole", "videaso", "p2", "ya somos 800"...
 
-# Para el creador: preguntas de datos, criticas, quejas, negocio, insultos, temas delicados
+# Para el creador: negocio, insultos, temas delicados, datos y quejas del video
 NO_AUTO = re.compile(r"precio|cu[aá]nto|cobra|vend[eoi]|compra|colabora|promo|publicidad|negocio|contrat|link|enlace|whatsapp|"
                      r"mentira|fals[oa]|fake|error|equivocad|incorrect|corrig|copiad|rob[oa]ste|robas|plagio|"
                      r"basura|asco|\bodio|idiota|est[uú]pid|mierda|puto|pendej|malo\b|aburrid|p[eé]simo|horrible|fraude|"
@@ -27,7 +31,7 @@ NO_AUTO = re.compile(r"precio|cu[aá]nto|cobra|vend[eoi]|compra|colabora|promo|p
 REPARO = re.compile(r"\bno (es|era|fue|son|eran|hay|tiene|tienen|sabes|dices)\b|en realidad|realmente|en verdad|pero\b|aunque|"
                     r"sin embargo|ojo\b|nunca|jam[aá]s", re.I)
 LETRAS = re.compile(r"[A-Za-zÁÉÍÓÚáéíóúÑñ]")
-RISA = re.compile(r"(ja){2,}|jsj|ajj|(je){2,}|\bxd+\b|😂|🤣|😆", re.I)
+RISA = re.compile(r"(ja){2,}|jsj|ajj|(je){2,}|\bxd+\b|😂|🤣|😆|se quiere convertir|\bmosquito|\bfigo\b|\bdebe ser el agua|\bsonny\b", re.I)
 TRISTE = re.compile(r"😢|😭|💔|🥺|\btriste|llor[oé]|lloro|duele|me pas[oó]|me proyect", re.I)
 POLE = re.compile(r"\bpole\b|\bp[123]\b|podio|primero|primera|presente|fan n[uú]mero|desde el pr[ií]ncipio|lleg[uéeo]+ tarde|me demor", re.I)
 ELOGIO = re.compile(r"videaso|v[ií]deo?aso|cine\b|crack|genial|buen[ií]simo|excelente|incre[ií]ble|sigue as[ií]|siguen as[ií]|"
@@ -37,54 +41,95 @@ GRACIAS = re.compile(r"gracias|thank", re.I)
 SALUDO = re.compile(r"\bhola\b|\bholi\b|saludos|buen[oa]s? (d[ií]a|tarde|noche)|buenas\b|feliz (navidad|a[ñn]o)|felices fiestas", re.I)
 ESPERA = re.compile(r"ya lo quiero ver|ya quiero|no puedo esperar|lo espero|esperando|vamos por|vamos a por|ya casi|ya somos|\bvamos\b", re.I)
 CORAZON = re.compile(r"[❤💙💛🧡💚🖤🤍💜🩷]|😍|🥰|😘|👏|🙌|🔥|💪|🫡|👌|👍")
+# un emoji (con variante, tono de piel o secuencia unida con ZWJ)
+BASE = "[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2B06\u2B07\u2764\u2B1B\u2B1C\u2934\u2935\u21AA\u2194-\u2199]"
+EMOJI = re.compile(BASE + "[\uFE0F\U0001F3FB-\U0001F3FF]?(?:\u200D" + BASE + "[\uFE0F\U0001F3FB-\U0001F3FF]?)*")
+
+
+def combos(aperturas, cierres):
+    return [f"{a} {c}" for a in aperturas for c in cierres]
+
 
 RESPUESTAS = {
-    "emoji_corazon": ["❤️🏁", "🔥🏁", "🫡🏁", "🙌🏁", "🏁❤️", "🏎️🔥", "🏁🔥"],
-    "emoji_risa": ["😂🏁", "😄🏁", "🤣🏁", "😂🔥", "😄🏎️"],
-    "emoji_triste": ["🥺🏁", "🫂🏁", "🥺🏎️"],
-    "emoji_otro": ["🔥🏁", "🏁🫡", "🏎️🔥", "🏁👀", "🙌🏁"],
-    "sin_texto": ["🔥🏁", "🏁🫡", "🏎️🔥", "🙌🏁"],
-    "pole": ["¡Pole confirmada! 🏁🫡", "¡Siempre en primera fila! 🏁🫡", "¡Podio asegurado! 🥈🫡 La pole la tenemos en la mira",
-             "¡Esta vez sí, pole! 🏁🫡", "¡Pole para ti! 🏆🏁", "¡Llegaste en pole! 🏁🔥 Gracias por estar siempre",
-             "¡Parrilla de salida, primera fila! 🏁🫡", "¡Vuelta rápida de la fidelidad! 🏎️🫡"],
-    "sinpole": ["¡Sin pole pero con la vuelta rápida de la fidelidad! 😄🫡", "¡El podio va y viene, la constancia no! 🫡🏁",
-                "¡Mañana la pole es tuya! 🏁🔥", "¡Lo que cuenta es llegar! 🫡🏎️"],
-    "elogio": ["¡Gracias, crack! 🫡 Vienen más 🏁", "¡Qué bueno que te gustó! 🔥🏁", "¡Gracias por la fe de siempre! 🫡 Aquí seguimos a fondo 🏁",
-               "¡Eso motiva! 🙌 A seguir acelerando 🏁", "¡Gracias! 🫡 Todavía falta lo mejor 🏁", "¡Mil gracias, crack! 🏎️🔥",
-               "¡A fondo! 🏁 Gracias por estar aquí 🫡", "Se agradece mucho 🙌🏁 Vienen más videos"],
-    "gracias": ["¡A ti por estar aquí! 🫡🏁", "¡Con gusto! 🙌 Vienen más 🏁", "¡Gracias a ti, crack! 🏎️🔥", "Para eso estamos 🫡🏁"],
-    "risa": ["¡Jajaja! 😂🏁", "¡Jajaja, así es! 😄🏎️", "😂 Qué buena 🏁", "¡Jajaja, no falla! 🤣🏁", "¡Jajaja! 😄🔥"],
-    "triste": ["Nos pegó a todos 🥺🏁", "A todos nos pasó 🥺😅 Ese video pega fuerte 🏁", "Qué momento, ¿no? 🥺🏁"],
-    "saludo": ["¡Hola! 🏁 Gracias por pasar por aquí 🫡", "¡Un saludo, crack! 🙌🏁", "¡Feliz pista! 🏁🫡 Gracias por comentar",
-               "¡Hola! 🏎️ Qué gusto tenerte por aquí"],
-    "espera": ["¡Ya falta menos! 🏁🔥", "¡Vamos con todo! 🏎️🫡", "¡A fondo! 🏁🔥 Gracias por empujar", "¡Con esa hinchada, se llega! 🙌🏁"],
-    "otro": ["¡Gracias por comentar! 🏁", "Te leemos 🏁🫡", "¡Gracias por pasar por aquí! 🏎️", "Gracias por sumarte 🙌🏁",
-             "¡Gracias, crack! 🏎️🫡", "Aquí seguimos a fondo 🏁🔥"],
+    "sin_texto": ["🔥🏁", "🏁🫡", "🏎️🔥", "🙌🏁", "👀🏁", "🫡🏎️", "🏁✨", "🔥🏎️", "💨🏁", "🏆🔥"],
+    "risa": ["¡Jajaja! 😂🏁", "Ese comentario va directo al muro de campeones 😂🏆", "Pit stop de risa: 2,3 segundos 😂⏱️",
+             "Eso merece repetición en cámara lenta 📺😂", "Me hiciste perder la vuelta de formación 😂🏁",
+             "¡Jajaja, el equipo de estrategia ya lo está apelando! 😂📋", "Comentario con DRS activado 😂💨",
+             "Casi me sale humo de los frenos de la risa 😂🔥", "¡Jajaja, eso va a bandera verde de buen humor! 😂🟢",
+             "Esa se la llevó la vuelta rápida 😂⏱️", "Jajaja, buena esa 😄🏎️", "Ya me imagino la cara del ingeniero de pista 😂🎧",
+             "¡Jajaja, no falla! 🤣🏁", "Eso fue más rápido que un cambio de neumáticos 😂🛞", "Mejor comentario de la semana, sin discusión 😂🥇",
+             "Jajaja, cuidado que después nos lo cobran en la FIA 😂⚖️", "Nos hiciste el día, crack 😄🫡"],
+    "triste": ["Nos pegó a todos 🥺🏁", "A todos nos pasó 🥺😅 Ese video pega fuerte", "Qué momento, ¿no? 🥺🏁",
+               "Hasta los cascos se empañaron 🥺🏎️", "Sin cortarnos: a nosotros también 🥺🫂", "Este sí que se sintió en el pecho 🥺🏁"],
+    "saludo": combos(["¡Hola!", "¡Un saludo, crack!", "¡Bienvenido a la parrilla!", "¡Feliz pista!"],
+                     ["Gracias por pasar por aquí 🏁", "Qué gusto tenerte por aquí 🏎️", "Ya estás en la primera fila 🫡", "Aquí hay motor para rato 🔥"]),
+    "espera": ["¡Ya falta menos! 🏁🔥", "¡Vamos con todo! 🏎️🫡", "¡A fondo! 🏁🔥 Gracias por empujar", "¡Con esa hinchada, se llega! 🙌🏁",
+               "¡Semáforo en rojo, motores listos! 🚦🔥", "¡Ya casi se apagan las luces! 🚦🏁", "¡Contando los segundos igual que tú! ⏱️🏎️",
+               "¡Esto se calienta! 🔥 Abróchate el cinturón 🏁", "¡Eso es tener hambre de carrera! 🏁😄"],
+    "elogio": combos(["¡Gracias, crack!", "¡Eso motiva!", "¡Se agradece mucho!", "¡Qué bueno que te gustó!", "¡Mil gracias!",
+                      "¡Eso es combustible para el equipo!", "¡Gracias por la buena onda!", "¡Con comentarios así el motor suena mejor!"],
+                     ["Vienen más 🏁", "Todavía falta lo mejor 🔥", "A seguir acelerando 🏎️", "Aquí seguimos a fondo 🫡",
+                      "El próximo viene con más gas ⛽🏁", "Gracias por estar en la parrilla 🙌"])
+              + ["Ese comentario lo guardamos en el garaje de los favoritos 🏆", "Tus palabras valen más que un trofeo 🏆🫡",
+                 "Si esto es un podio, ya estás arriba con champaña 🥂🏁", "Eso sube las revoluciones del equipo 📈🔥"],
+    "gracias": ["¡A ti por estar aquí! 🫡🏁", "¡Con gusto! 🙌 Vienen más 🏁", "¡Gracias a ti, crack! 🏎️🔥", "Para eso estamos 🫡🏁",
+                "¡De nada, piloto! 🫡🏎️", "¡Siempre a la orden en boxes! 🛠️🏁", "El gusto es nuestro 🙌🔥"],
+    "otro": ["¡Gracias por comentar! 🏁", "Te leemos 🏁🫡", "Gracias por sumarte 🙌🏁", "¡Gracias, crack! 🏎️🫡", "Aquí seguimos a fondo 🏁🔥",
+             "Comentario recibido en boxes 📻🏁", "Mensaje recibido, cambio y fuera 📻🫡", "Anotado en la libreta del ingeniero 📝🏎️",
+             "Te dejamos un lugar en la parrilla 🏁👀", "Gracias por darle gas a la conversación 🔥🏁", "Llegó a la meta de los comentarios 🏁🫡",
+             "Eso va directo al muro de boxes 📻🏁", "Buena esa, crack 👀🏎️"],
 }
-
-
-VIP = {"tomcra223"}  # fan numero 1: casi siempre comenta "pole", "videaso", "p2", "ya somos 800"...
 
 VIP_RESPUESTAS = {
     "hito": ["¡Y subiendo! 🚀 Esto es gracias a ti 🫡", "¡Qué hinchada! 🎉🏁 Vamos por más", "¡Así se hace comunidad! 🙌🏁 Gracias por empujar",
              "¡Vamos por los mil! 🏆🔥 Y tú, en primera fila", "¡Cada número lo hacen ustedes! 🫡🏎️", "¡La parrilla se llena! 🏁🎉 Gracias, crack",
-             "¡Esto crece por gente como tú! 🙌🔥", "¡Ya se siente la hinchada! 🏁🎉"],
-    "pole": ["¡Pole confirmada! 🏁🫡", "¡Siempre en primera fila! 🏁🫡", "¡Pole para ti! 🏆🏁", "¡Llegaste en pole! 🏁🔥 Gracias por estar siempre",
+             "¡Esto crece por gente como tú! 🙌🔥", "¡Ya se siente la hinchada! 🏁🎉", "¡Cuidado que ya casi no cabemos en la parrilla! 🏎️😄",
+             "¡El contador acelera más que un V8! 📈🔥", "¡Vamos camino al podio de los mil! 🥇🏁", "¡Llegó otro grupo de aficionados al paddock! 🎉🏎️",
+             "¡Esto ya es una tribuna llena! 🏟️🙌", "¡Con números así hasta el cronómetro sonríe! ⏱️😄", "¡A este ritmo toca ampliar el garaje! 🛠️🎉"],
+    "pole": combos(["¡Pole!", "¡Pole confirmada!", "¡Primero otra vez!", "¡Llegaste primero!", "¡Largaste en la pole!"],
+                   ["Como siempre 😄🏁", "Ni el semáforo te gana 🚦🔥", "Con neumáticos blandos 🛞🔥", "Gracias por estar siempre 🫡",
+                    "Aquí nadie te quita el lugar 🏆", "Qué puntualidad de campeón ⏱️🏁"]) +
+            ["¡Pole confirmada! 🏁🫡", "¡Siempre en primera fila! 🏁🫡", "¡Pole para ti! 🏆🏁", "¡Llegaste en pole! 🏁🔥 Gracias por estar siempre",
              "¡Parrilla de salida, primera fila! 🏁🫡", "¡Vuelta rápida de la fidelidad! 🏎️🫡", "¡Pole y vuelta rápida! 🏁⏱️🔥",
              "¡Primero en la meta de los comentarios! 🏁🏆", "¡Eso es llegar con el motor caliente! 🔥🏁", "¡Pole, como siempre! 🫡🏎️",
-             "¡Cronómetro en mano, y primero otra vez! ⏱️🏁", "¡Sales primero, como siempre! 🏁🫡"],
-    "tarde": ["¡Mejor tarde que nunca! 🏁🫡", "¡Tranqui, aquí no hay bandera a cuadros! 🏁 Llegas a tiempo", "¡El que llega tarde también corre! 😄🏎️",
-              "¡Tarde pero seguro! 🫡🏁", "¡Las chispas te esperaban! 🔥🏁", "¡Llegas con la vuelta de honor! 🏁😄",
-              "¡Menos mal que no es 24 horas! 😴🏁 Aquí te guardamos el relevo"],
+             "¡Cronómetro en mano, y primero otra vez! ⏱️🏁", "¡Sales primero, como siempre! 🏁🫡", "¡Ni el semáforo te gana! 🚦😄",
+             "¡Tienes el contrato con la pole firmado! ✍️🏁", "¡Y con neumáticos blandos! 🛞🔥", "Pole sellada por la FIA, no se apela ⚖️🏁",
+             "¡Más rápido que el dron de la transmisión! 🚁🏁", "¡Primero, hasta antes de que cargue el video! ⚡🫡",
+             "¡Más puntual que el pitido del semáforo! 🚦🏆", "¡El campeón de los comentarios ataca de nuevo! 🏆😄"],
     "podio": ["¡Podio asegurado! 🥈🫡 La pole la tenemos en la mira", "¡El podio va y viene, la constancia no! 🫡🏁",
               "¡Sin pole pero con la vuelta rápida de la fidelidad! 😄🫡", "¡Mañana la pole es tuya! 🏁🔥", "¡Lo que cuenta es llegar! 🫡🏎️",
-              "¡En el podio también se celebra! 🥂🏁", "¡Por centésimas! ⏱️😄 La próxima es tuya", "¡Presente y en el podio! 🫡🏆"],
-    "elogio": ["¡Gracias por la fe de siempre! 🫡 Aquí seguimos a fondo 🏁", "¡Gracias, crack! 🫡 Vienen más 🏁", "¡Con fans así se acelera! 🙌🏎️",
-               "¡Eso motiva! 🔥 A seguir acelerando 🏁", "¡Gracias por no fallar nunca! 🫡🏁", "¡Tú sí que sabes de estreno! 🎬🫡",
-               "¡Función de estreno con asistencia perfecta! 🎬🫡", "¡Gracias, fan número uno! 🏆🏁", "Se agradece mucho 🙌🏁 Todavía falta lo mejor"],
-    "otro": ["¡Gracias, crack! 🫡🏁", "¡Siempre presente! 🙌🏁", "¡Tú nunca falta! 🫡🏎️", "¡A fondo contigo! 🏁🔥", "¡Gracias por estar siempre! 🫡",
-             "¡Así se hace! 🏁🙌", "¡Fan número uno! 🏆🫡", "¡Con esa hinchada, se llega! 🙌🏁"],
+              "¡En el podio también se celebra! 🥂🏁", "¡Por centésimas! ⏱️😄 La próxima es tuya", "¡Presente y en el podio! 🫡🏆",
+              "¡Te ganaron por un DRS! 😂💨 La revancha es mañana", "¡Segundo, pero con la mejor sonrisa del podio! 😄🥈",
+              "¡Esa pelea por la pole estuvo apretada! 🏁😅", "¡Tranqui, la pole se gana a la próxima curva! 🏁🔥",
+              "¡Los verdaderos campeones se miden en constancia! 🏆🫡", "¡Hasta un Hamilton pierde alguna pole! 😄🏎️", "¡Ya vendrá la revancha! 🏁💪"],
+    "tarde": ["¡Mejor tarde que nunca! 🏁🫡", "¡Tranqui, aquí no hay bandera a cuadros! 🏁 Llegas a tiempo", "¡El que llega tarde también corre! 😄🏎️",
+              "¡Tarde pero seguro! 🫡🏁", "¡Las chispas te esperaban! 🔥🏁", "¡Llegas con la vuelta de honor! 🏁😄",
+              "¡Menos mal que no es 24 horas! 😴🏁 Aquí te guardamos el relevo", "¡Llegaste en la vuelta de calentamiento! 🚦😄",
+              "¡Safety car a tu favor! 🚨🏁 Te dio tiempo de alcanzar", "¡Pit stop lento, pero saliste a pista! 🛞😅",
+              "¡Pasó el reloj, pero tu lugar está guardado! ⏱️🫡", "¡Hasta Alonso llega a la carrera en la última vuelta! 😄🏎️",
+              "¡Tu asiento sigue caliente! 🔥😄", "¡El video también te esperaba! 🎬🫡"],
+    "elogio": combos(["¡Gracias por la fe de siempre!", "¡Gracias, crack!", "¡Con fans así se acelera!", "¡Eso motiva!", "¡Gracias por no fallar nunca!",
+                      "¡Función de estreno con asistencia perfecta!", "¡Gracias, fan número uno!", "¡Tú sí sabes de estrenos!"],
+                     ["Todavía falta lo mejor 🏁", "Vienen más 🔥", "Aquí seguimos a fondo 🫡", "El próximo viene con más gas ⛽🏁", "Qué bueno tenerte en primera fila 🙌"])
+              + ["¡Ese comentario lo enmarcamos en el garaje! 🖼️🏆", "¡Crítico oficial del canal: aprobado! 🎬🫡", "¡Cinco estrellas de nuestro crítico favorito! ⭐🏁"],
+    "otro": ["¡Gracias, crack! 🫡🏁", "¡Siempre presente! 🙌🏁", "¡Tú nunca faltas! 🫡🏎️", "¡A fondo contigo! 🏁🔥", "¡Gracias por estar siempre! 🫡",
+             "¡Así se hace! 🏁🙌", "¡Fan número uno! 🏆🫡", "¡Con esa hinchada se llega! 🙌🏁", "¡Tú sí sabes de carreras! 🏁😄",
+             "¡Comentarista oficial del paddock! 🎙️🏁", "¡Esa es la actitud de campeón! 🏆🔥", "¡Contigo la parrilla no se queda vacía! 🏎️🏁",
+             "¡Mensaje recibido en boxes, crack! 📻🫡", "¡Cada comentario tuyo suma puntos! 📈🏆", "¡Gracias por ser parte del equipo! 🛠️🫡"],
 }
+
+
+def espejo(t, usadas):
+    """Comentario de solo emoji: se contesta con el mismo emoji (variando el adorno para no repetir)."""
+    em = []
+    for e in EMOJI.findall(t):
+        if e not in em:
+            em.append(e)
+    em = em[:3]
+    mio = "".join(em)
+    opciones = [mio, mio + "🏁", "🏁" + mio, mio + "🏎️", mio + "🔥", mio + "🫡", mio + mio, "🏎️" + mio, mio + "✨"]
+    libres = [o for o in opciones if o not in usadas]
+    return random.choice(libres or opciones)
 
 
 def decidir_vip(t, usadas):
@@ -101,18 +146,26 @@ def decidir_vip(t, usadas):
         cat = "tarde"
     elif re.search(r"\bpole\b|\bp1\b|primero|primera|presente", t, re.I):
         cat = "pole"
+    elif RISA.search(t):
+        return elegir("risa", RESPUESTAS["risa"], usadas, "vip_")
     elif ELOGIO.search(t) or CORAZON.search(t):
         cat = "elogio"
     else:
         cat = "otro"
-    libres = [r for r in VIP_RESPUESTAS[cat] if r not in usadas]
-    return "vip_" + cat, random.choice(libres or VIP_RESPUESTAS[cat])
+    return elegir(cat, VIP_RESPUESTAS[cat], usadas, "vip_")
+
+
+def elegir(cat, pool, usadas, prefijo=""):
+    libres = [r for r in pool if r not in usadas]
+    return prefijo + cat, random.choice(libres or pool)
 
 
 def decidir(texto, usadas=(), quien=""):
     """Devuelve (categoria, respuesta). Respuesta None = se deja para el creador."""
     t = (texto or "").strip()
     sin = re.sub(r"@[\w.]+", "", t).strip()
+    if t and not LETRAS.search(sin) and EMOJI.search(t):
+        return "emoji", espejo(sin, usadas)
     if t and quien.lower() in VIP:
         return decidir_vip(t, usadas)
     if not t:
@@ -121,15 +174,12 @@ def decidir(texto, usadas=(), quien=""):
         return "creador", None
     elif REPARO.search(t) and not (POLE.search(t) or ELOGIO.search(t)):
         return "creador", None
-    elif not LETRAS.search(sin):
-        cat = ("emoji_triste" if TRISTE.search(t) else "emoji_risa" if RISA.search(t)
-               else "emoji_corazon" if CORAZON.search(t) else "emoji_otro")
     elif TRISTE.search(t):
         cat = "triste"
     elif re.search(r"sin (la )?(pole|podio)|ganaron|me gan", t, re.I) and POLE.search(t):
-        cat = "sinpole"
+        return elegir("sinpole", VIP_RESPUESTAS["podio"], usadas)
     elif POLE.search(t):
-        cat = "pole"
+        return elegir("pole", VIP_RESPUESTAS["pole"], usadas)
     elif RISA.search(t):
         cat = "risa"
     elif ELOGIO.search(t):
@@ -144,8 +194,7 @@ def decidir(texto, usadas=(), quien=""):
         cat = "otro"
     else:
         return "creador", None
-    libres = [r for r in RESPUESTAS[cat] if r not in usadas]
-    return cat, random.choice(libres or RESPUESTAS[cat])
+    return elegir(cat, RESPUESTAS[cat], usadas)
 
 
 def pedir(url, datos=None):
