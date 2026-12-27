@@ -73,6 +73,9 @@ VIP_RESPUESTAS = {
              "¡Parrilla de salida, primera fila! 🏁🫡", "¡Vuelta rápida de la fidelidad! 🏎️🫡", "¡Pole y vuelta rápida! 🏁⏱️🔥",
              "¡Primero en la meta de los comentarios! 🏁🏆", "¡Eso es llegar con el motor caliente! 🔥🏁", "¡Pole, como siempre! 🫡🏎️",
              "¡Cronómetro en mano, y primero otra vez! ⏱️🏁", "¡Sales primero, como siempre! 🏁🫡"],
+    "tarde": ["¡Mejor tarde que nunca! 🏁🫡", "¡Tranqui, aquí no hay bandera a cuadros! 🏁 Llegas a tiempo", "¡El que llega tarde también corre! 😄🏎️",
+              "¡Tarde pero seguro! 🫡🏁", "¡Las chispas te esperaban! 🔥🏁", "¡Llegas con la vuelta de honor! 🏁😄",
+              "¡Menos mal que no es 24 horas! 😴🏁 Aquí te guardamos el relevo"],
     "podio": ["¡Podio asegurado! 🥈🫡 La pole la tenemos en la mira", "¡El podio va y viene, la constancia no! 🫡🏁",
               "¡Sin pole pero con la vuelta rápida de la fidelidad! 😄🫡", "¡Mañana la pole es tuya! 🏁🔥", "¡Lo que cuenta es llegar! 🫡🏎️",
               "¡En el podio también se celebra! 🥂🏁", "¡Por centésimas! ⏱️😄 La próxima es tuya", "¡Presente y en el podio! 🫡🏆"],
@@ -94,7 +97,9 @@ def decidir_vip(t, usadas):
         cat = "podio"
     elif re.search(r"somos \d+|ya \d{3,}|\b\d{3,4}\b|mil\b", t, re.I):
         cat = "hito"
-    elif re.search(r"\bpole\b|\bp1\b|primero|primera|presente|lleg[uéeo]+ tarde|me demor", t, re.I):
+    elif re.search(r"lleg[uéeo]+ tarde|me demor|tarde\b|dormid|me qued[eé] dormido|me perd[ií]", t, re.I):
+        cat = "tarde"
+    elif re.search(r"\bpole\b|\bp1\b|primero|primera|presente", t, re.I):
         cat = "pole"
     elif ELOGIO.search(t) or CORAZON.search(t):
         cat = "elogio"
