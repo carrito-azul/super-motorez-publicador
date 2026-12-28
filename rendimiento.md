@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-27 20:32 · Videos medidos: 26 · Con dato de 24 h: 25 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-27 21:45 · Videos medidos: 26 · Con dato de 24 h: 25 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` con 194.414 reproducciones (medición 7d). Gancho: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?».
@@ -38,7 +38,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-23-nochebuena-el-regalo-de-hamilton` | 12-24 20:31 | imagina | 45 s | 1.739 | 30 % | 39 % | 0.7 | 7.3 | 1.768 vistas (72h) |
 | `2026-12-24-suzuka-2005-anime` | 12-25 20:31 | historia | 73 s | 1.300 | 56 % | 12 % | 0.0 | 1.7 | 1.300 vistas (24h) |
 | `2026-12-26-el-volante-que-tiembla-a-cien` | 12-26 20:31 | sintoma_con_paradoja | 49 s | 20.476 | 33 % | 41 % | 1.0 | 2.0 | 20.476 vistas (24h) |
-| `2026-12-26-el-auto-que-se-va-de-lado` | 12-27 20:32 | sintoma_pregunta_corta | 48 s | — | — | — | — | — | — vistas (—) |
+| `2026-12-26-el-auto-que-se-va-de-lado` | 12-27 20:32 | sintoma_pregunta_corta | 48 s | — | — | — | — | — | 1.436 vistas (1h) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -190,7 +190,7 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` (pregunta_directa: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?», salto 20 %). Mantén su forma salvo en la variable que se pruebe.
-- **Ya en cola (aún no publicados):** `2026-12-26-la-mama-de-checo-le-bloqueo-las-llamadas` prueba pregunta_directa; `2026-12-26-la-mentira-de-leclerc-a-su-papa` prueba pregunta_directa; `2026-12-27-el-campeon-que-rechazo-el-numero-1` prueba pregunta_directa; `2026-12-27-el-dia-que-senna-freno-por-comas` prueba pregunta_directa; `2026-12-27-la-foto-del-pedal-secreto` prueba pregunta_directa; `2026-12-27-la-licencia-de-verstappen` prueba pregunta_directa; `2026-12-27-por-que-las-llantas-son-negras` prueba pregunta_directa; `2026-12-28-por-que-una-marca-de-llantas-elige-los-m` prueba pregunta_directa. No repitas esas pruebas.
+- **Ya en cola (aún no publicados):** `2026-12-26-la-mama-de-checo-le-bloqueo-las-llamadas` prueba pregunta_directa; `2026-12-26-la-mentira-de-leclerc-a-su-papa` prueba pregunta_directa; `2026-12-27-el-campeon-que-rechazo-el-numero-1` prueba pregunta_directa; `2026-12-27-el-dia-que-senna-freno-por-comas` prueba pregunta_directa; `2026-12-27-la-foto-del-pedal-secreto` prueba pregunta_directa; `2026-12-27-la-licencia-de-verstappen` prueba pregunta_directa; `2026-12-27-por-que-las-llantas-son-negras` prueba pregunta_directa; `2026-12-28-por-que-la-primera-gasolinera-del-mundo-` prueba pregunta_directa; `2026-12-28-por-que-una-marca-de-llantas-elige-los-m` prueba pregunta_directa. No repitas esas pruebas.
 - **Esperando datos:** 2026-12-26-el-auto-que-se-va-de-lado (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
