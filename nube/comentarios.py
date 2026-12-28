@@ -18,6 +18,7 @@ DIAS = 7             # no se contestan comentarios mas viejos
 MAX_POR_VUELTA = 15  # tope por vuelta, para no parecer spam (el fan numero 1 no cuenta)
 PRUEBA = os.environ.get("SOLO_PRUEBA") == "1"
 AQUI = os.path.dirname(os.path.abspath(__file__))
+SEGUIDORES = [0]  # se rellena en main con los seguidores reales
 VIP = {"tomcra223"}  # fan numero 1: casi siempre comenta "pole", "videaso", "p2", "ya somos 800"...
 
 # Para el creador: negocio, insultos, temas delicados, datos y quejas del video
@@ -96,6 +97,16 @@ VIP_RESPUESTAS = {
              "¡Tienes el contrato con la pole firmado! ✍️🏁", "¡Y con neumáticos blandos! 🛞🔥", "Pole sellada por la FIA, no se apela ⚖️🏁",
              "¡Más rápido que el dron de la transmisión! 🚁🏁", "¡Primero, hasta antes de que cargue el video! ⚡🫡",
              "¡Más puntual que el pitido del semáforo! 🚦🏆", "¡El campeón de los comentarios ataca de nuevo! 🏆😄"],
+    "hito_cerca": ["¡Solo {n} más y llegamos a los mil! 🏆🔥 Tú contando, como siempre 👀", "¡Faltan {n}! 🚀 Y tú, el primero en avisar 🫡",
+                   "¡{n} para el mil! 🎉 Contigo llevando la cuenta, no se nos pierde ni uno 👀", "¡Ya casi, solo {n}! 🏁 Esto tiene tu firma 🫡",
+                   "¡Cuenta regresiva: {n}! ⏱️🔥 Y tú desde la primera fila", "¡{n} y abrimos el champán! 🥂🏁 Contigo desde los 800",
+                   "¡Nuestro cronometrista oficial! ⏱️ Faltan {n} para los mil 🏆"],
+    "pit": ["¡Pit stop de emergencia! 🛞😂 Cambio de llanta en 2,3 segundos y de vuelta a pista", "¡Llama al equipo de boxes! 📻🛞 Te esperamos en la salida",
+            "¡Eso se arregla con un pit stop rápido! 🛠️😄 Vuelve pronto a pista", "¡Y sin mecánicos de F1 a la mano! 😂🏁 Cuídate en la pista",
+            "¡Bandera amarilla! 🟨😄 Cambia esa llanta y regresas con ventaja", "¡Tú sí vives la carrera en carne propia! 🏎️😂 Cuídate, crack"],
+    "perdon": ["¡Perdonado, pero con multa de un comentario doble la próxima! 😂🏁", "¡Tranqui, crack! El vistazo cuenta igual 🫡 La pole te espera",
+               "¡Visto desde la tribuna también vale! 👀🏁 Pero el próximo ya sabemos qué toca 😄", "¡Tu fidelidad no está en duda! 🫡🏆 Eso no cuenta como falta",
+               "¡Anotado en la libreta! 📝😂 Mañana compensas con una pole doble", "¡Hasta el campeón se salta una vuelta! 😄🏁 Aquí no hay sanción"],
     "podio": ["¡Podio asegurado! 🥈🫡 La pole la tenemos en la mira", "¡El podio va y viene, la constancia no! 🫡🏁",
               "¡Sin pole pero con la vuelta rápida de la fidelidad! 😄🫡", "¡Mañana la pole es tuya! 🏁🔥", "¡Lo que cuenta es llegar! 🫡🏎️",
               "¡En el podio también se celebra! 🥂🏁", "¡Por centésimas! ⏱️😄 La próxima es tuya", "¡Presente y en el podio! 🫡🏆",
@@ -141,7 +152,15 @@ def decidir_vip(t, usadas):
     if re.search(r"sin (la )?(pole|podio)|ganaron|me gan|\bp[23]\b|podio|segundo|tercero", t, re.I):
         cat = "podio"
     elif re.search(r"somos \d+|ya \d{3,}|\b\d{3,4}\b|mil\b", t, re.I):
+        faltan = 1000 - SEGUIDORES[0] if SEGUIDORES[0] else 0
+        if 0 < faltan < 60:
+            libres = [r.format(n=faltan) for r in VIP_RESPUESTAS["hito_cerca"]]
+            return elegir("vip_hito_cerca", libres, usadas)
         cat = "hito"
+    elif re.search(r"llanta|pinch|neum[aá]tic|gasolina|combustible|aceite|se me cay|choc[oué]|averi|gr[uú]a|bandera (roja|amarilla)", t, re.I):
+        cat = "pit"
+    elif re.search(r"perd[oó]n|disculp|no coment|sin coment|no dej", t, re.I):
+        cat = "perdon"
     elif re.search(r"lleg[uéeo]+ tarde|me demor|tarde\b|dormid|me qued[eé] dormido|me perd[ií]", t, re.I):
         cat = "tarde"
     elif re.search(r"\bpole\b|\bp1\b|primero|primera|presente", t, re.I):
@@ -222,7 +241,12 @@ def main(env):
     base = f"https://{env.get('API_HOST') or 'graph.facebook.com'}/{env.get('GRAPH_VERSION') or 'v25.0'}"
     token = env["FB_PAGE_TOKEN"]
     omitir = ignorados()
-    q = urllib.parse.urlencode({"access_token": token, "limit": 30,
+    try:
+        SEGUIDORES[0] = int(pedir(f"{base}/{env['IG_USER_ID']}?" + urllib.parse.urlencode(
+            {"fields": "followers_count", "access_token": token})).get("followers_count") or 0)
+    except Exception:
+        SEGUIDORES[0] = 0
+    q =urllib.parse.urlencode({"access_token": token, "limit": 30,
                                 "fields": "comments.limit(50){id,text,username,timestamp,replies{username,text}}"})
     pendientes, usadas = [], set()
     for m in pedir(f"{base}/{env['IG_USER_ID']}/media?{q}").get("data", []):
