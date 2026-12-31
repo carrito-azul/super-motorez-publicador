@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2026-12-29 23:45 · Videos medidos: 28 · Con dato de 24 h: 27 · Meta: 50.000 reproducciones en un video
+Última medición: 2026-12-30 20:32 · Videos medidos: 29 · Con dato de 24 h: 28 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` con 194.414 reproducciones (medición 7d). Gancho: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?».
@@ -34,13 +34,14 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-19-como-un-chico-de-20-anos-le-gano-el-camp` | 12-20 20:31 | pregunta_directa | 50 s | 1.365 | 29 % | 32 % | 1.7 | 3.4 | 1.411 vistas (7d) |
 | `2026-12-19-que-va-a-pasar-con-hamilton-ahora-que-su` | 12-21 21:52 ⚠ | pregunta_directa | 47 s | 2.061 | 28 % | 44 % | 1.7 | 5.1 | 2.215 vistas (7d) |
 | `2026-12-22-por-que-el-papa-de-verstappen-lo-dejo-en` | 12-22 20:31 | pregunta_directa | 54 s | 11.304 | 26 % | 53 % | 5.7 | 6.6 | 12.147 vistas (7d) |
-| `2026-12-23-por-que-el-papa-de-colapinto-vendio-su-c` | 12-23 20:32 | pregunta_directa | 49 s | 8.100 | 29 % | 48 % | 2.5 | 12.3 | 10.841 vistas (72h) |
+| `2026-12-23-por-que-el-papa-de-colapinto-vendio-su-c` | 12-23 20:32 | pregunta_directa | 49 s | 8.100 | 29 % | 48 % | 2.5 | 12.3 | 12.042 vistas (7d) |
 | `2026-12-23-nochebuena-el-regalo-de-hamilton` | 12-24 20:31 | imagina | 45 s | 1.739 | 30 % | 39 % | 0.7 | 7.3 | 1.768 vistas (72h) |
 | `2026-12-24-suzuka-2005-anime` | 12-25 20:31 | historia | 73 s | 1.300 | 56 % | 12 % | 0.0 | 1.7 | 1.313 vistas (72h) |
 | `2026-12-26-el-volante-que-tiembla-a-cien` | 12-26 20:31 | sintoma_con_paradoja | 49 s | 20.476 | 33 % | 41 % | 1.0 | 2.0 | 25.790 vistas (72h) |
-| `2026-12-26-el-auto-que-se-va-de-lado` | 12-27 20:32 | sintoma_pregunta_corta | 48 s | 1.575 | 28 % | 38 % | 1.5 | 1.5 | 1.575 vistas (24h) |
+| `2026-12-26-el-auto-que-se-va-de-lado` | 12-27 20:32 | sintoma_pregunta_corta | 48 s | 1.575 | 28 % | 38 % | 1.5 | 1.5 | 1.591 vistas (72h) |
 | `2026-12-26-la-mama-de-checo-le-bloqueo-las-llamadas` | 12-28 20:32 | pregunta_directa | 56 s | 13.596 | 20 % | 59 % | 2.8 | 11.7 | 13.596 vistas (24h) |
-| `2026-12-26-la-mentira-de-leclerc-a-su-papa` | 12-29 20:32 | pregunta_directa | 52 s | — | — | — | — | — | 1.553 vistas (3h) |
+| `2026-12-26-la-mentira-de-leclerc-a-su-papa` | 12-29 20:32 | pregunta_directa | 52 s | 1.796 | 34 % | 42 % | 0.7 | 7.5 | 1.796 vistas (24h) |
+| `2026-12-27-la-licencia-de-verstappen` | 12-30 20:32 | pregunta_directa | 54 s | — | — | — | — | — | — vistas (—) |
 
 ⚠ = salió más de 45 min fuera de su hora programada: cuenta para aprender del contenido, no de los horarios. ≈ = sin medición de 24 h; se usa la de ~48 h (video anterior al sistema). 🧪 = Reel de prueba: Instagram lo enseña solo a quien no sigue la cuenta (sus vistas son de gente nueva).
 
@@ -79,6 +80,7 @@ Hipótesis (14 nov 2026, con 5 videos): para llegar lejos un video tiene que pas
 | `2026-12-26-el-volante-que-tiembla-a-cien` | 🟡 33 % | 🟡 41 % | 🔴 1.0 | 20.476 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 | `2026-12-26-el-auto-que-se-va-de-lado` | 🟢 28 % | 🟡 38 % | 🔴 1.5 | 1.575 | puerta 2 → la montaña rusa (`guia/guion.md`): curvas cada ~5 s, primera respuesta a la mitad |
 | `2026-12-26-la-mama-de-checo-le-bloqueo-las-llamadas` | 🟢 20 % | 🟢 59 % | 🟡 2.8 | 13.596 | puerta 3 → la fórmula de compartidos (`guia/guion.md`): las 3 preguntas antes de escribir |
+| `2026-12-26-la-mentira-de-leclerc-a-su-papa` | 🟡 34 % | 🟡 42 % | 🔴 0.7 | 1.796 | puerta 1 → el gancho (tipos en prueba; el mejor hasta ahora: el de menor salto) |
 
 ## Qué decisión funciona mejor
 
@@ -90,7 +92,7 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 |---|---|---|---|---|---|---|
 | dato_impactante | 1 | 4.138 | 21 % | 60 % | 0.3 | pista (1 video) |
 | reto_al_espectador | 1 | 8.685 | 22 % | 48 % | 2.4 | pista (1 video) |
-| pregunta_directa | 9 | 27.171 | 27 % | 48 % | 3.8 | tendencia |
+| pregunta_directa | 10 | 24.633 | 28 % | 47 % | 3.5 | regla |
 | afirmacion_contraria | 2 | 2.869 | 28 % | 44 % | 3.0 | pista |
 | sintoma_pregunta_corta | 1 | 1.575 | 28 % | 38 % | 1.5 | pista (1 video) |
 | paradoja | 7 | 2.827 | 30 % | 39 % | 5.5 | tendencia |
@@ -108,8 +110,8 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 | ternura / humor | 1 | 13.596 | 20 % | 59 % | 2.8 | pista (1 video) |
 | sorpresa / ternura | 1 | 8.685 | 22 % | 48 % | 2.4 | pista (1 video) |
 | admiración | 1 | 14.853 | 23 % | 54 % | 4.2 | pista (1 video) |
-| ternura / nostalgia | 2 | 81.758 | 25 % | 49 % | 4.0 | pista |
 | indignación / debate | 1 | 11.304 | 26 % | 53 % | 5.7 | pista (1 video) |
+| ternura / nostalgia | 3 | 55.104 | 28 % | 47 % | 2.9 | tendencia |
 | tensión / polémica | 1 | 2.061 | 28 % | 44 % | 1.7 | pista (1 video) |
 | ternura / gratitud | 1 | 8.100 | 29 % | 48 % | 2.5 | pista (1 video) |
 | asombro / superación | 1 | 1.365 | 29 % | 32 % | 1.7 | pista (1 video) |
@@ -122,7 +124,7 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| pilotos | 11 | 23.343 | 25 % | 50 % | 3.3 | regla |
+| pilotos | 12 | 21.548 | 26 % | 49 % | 3.1 | regla |
 | tecnologia | 1 | 1.510 | 26 % | 44 % | 2.4 | pista (1 video) |
 | actualidad_carrera | 3 | 1.999 | 30 % | 40 % | 10.0 | tendencia |
 | educativo_serie_f1_desde_cero | 5 | 2.788 | 31 % | 37 % | 3.3 | tendencia |
@@ -136,7 +138,7 @@ Solo con videos que ya tienen dato de 24 h. Con 1-2 videos es una **pista**; con
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
 | llamado_seguir | 2 | 16.692 | 27 % | 48 % | 5.1 | pista |
-| envialo_sigueme | 10 | 22.478 | 28 % | 45 % | 2.9 | regla |
+| envialo_sigueme | 11 | 20.598 | 29 % | 45 % | 2.7 | regla |
 | llamado_guardar | 3 | 3.412 | 30 % | 39 % | 3.7 | tendencia |
 | llamado_enviar | 11 | 3.736 | 31 % | 40 % | 3.9 | regla |
 | llamado_descripcion | 1 | 280 | 47 % | 52 % | 0.0 | pista (1 video) |
@@ -147,7 +149,7 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| sin relato | 27 | 11.473 | 30 % | 43 % | 3.5 | regla |
+| sin relato | 28 | 11.128 | 30 % | 43 % | 3.4 | regla |
 
 **Estilo visual**
 
@@ -173,6 +175,7 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 | CODE ART 2D: la recta de noche desde arriba, el globo con el anillo del año, paneles y barras | 1 | 3.812 | 32 % | 32 % | 4.7 | pista (1 video) |
 | 3D: cabina, llanta de cerca, columpio gigante, F1 de 2005 y taller | 1 | 20.476 | 33 % | 41 % | 1.0 | pista (1 video) |
 | CODE ART 2D: dos copas bajo focos, cascos, barras apiladas, la recta de Abu Dabi de noche | 1 | 2.229 | 33 % | 38 % | 4.7 | pista (1 video) |
+| CODE ART 3D: contrato gigante cuya tinta vuela y vuelve, cuarto de noche, termómetro en la lámpara, carretera de la costa, portón y pista de karts, garaje con cortina de metal, F1 dorado, cama vacía al amanecer, Bakú, Mónaco y su túnel desde el casco | 1 | 1.796 | 34 % | 42 % | 0.7 | pista (1 video) |
 | CODE ART 2D: auto en el box y en pista desde arriba, llantas, cronómetro, contadores grandes; transición en cada corte | 1 | 1.376 | 36 % | 38 % | 0.9 | pista (1 video) |
 | CODE ART 2D: pista de noche desde arriba, el box, el reloj de práctica, la tabla de puntos, el neumático dibujado en grande; transición en cada corte, motores variados | 1 | 1.426 | 38 % | 26 % | 1.6 | pista (1 video) |
 | CODE ART 2D: un carro de calle frente a una casa al amanecer, el motor por dentro (carburador, inyección, aceite), la taza de gasolina y los tanques; transición en cada corte | 1 | 2.325 | 42 % | 33 % | 1.5 | pista (1 video) |
@@ -183,7 +186,7 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| 50-60 s | 3 | 8.755 | 25 % | 48 % | 3.4 | tendencia |
+| 50-60 s | 4 | 7.015 | 28 % | 46 % | 2.7 | tendencia |
 | 40-50 s | 13 | 19.829 | 28 % | 46 % | 2.5 | regla |
 | más de 60 s | 9 | 2.360 | 33 % | 35 % | 5.2 | tendencia |
 | menos de 40 s | 2 | 2.254 | 38 % | 48 % | 1.8 | pista |
@@ -192,14 +195,14 @@ Sin datos todavía: pregunta, reflexion, llamado_comentar.
 
 | Opción | Videos | Vistas 24 h (prom.) | Salto (prom.) | Retención | Compart./1.000 | Confianza |
 |---|---|---|---|---|---|---|
-| 5 | 3 | 11.882 | 27 % | 46 % | 1.8 | tendencia |
+| 5 | 4 | 9.361 | 29 % | 45 % | 1.5 | tendencia |
 | 4 | 2 | 2.032 | 36 % | 36 % | 1.1 | pista |
 | 2 | 1 | 1.300 | 56 % | 12 % | 0.0 | pista (1 video) |
 
 ## Para el siguiente guion
 - **Punto de partida:** el gancho que menos gente salta hasta ahora es el de `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` (pregunta_directa: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?», salto 20 %). Mantén su forma salvo en la variable que se pruebe.
-- **Ya en cola (aún no publicados):** `2026-12-27-el-campeon-que-rechazo-el-numero-1` prueba pregunta_directa; `2026-12-27-el-dia-que-senna-freno-por-comas` prueba pregunta_directa; `2026-12-27-la-foto-del-pedal-secreto` prueba pregunta_directa; `2026-12-27-la-licencia-de-verstappen` prueba pregunta_directa; `2026-12-27-por-que-las-llantas-son-negras` prueba pregunta_directa; `2026-12-28-por-que-la-primera-gasolinera-del-mundo-` prueba pregunta_directa; `2026-12-28-por-que-una-marca-de-llantas-elige-los-m` prueba pregunta_directa; `2026-12-30-interlagos-2024-anime-verstappen-del-17-` prueba historia. No repitas esas pruebas.
-- **Esperando datos:** 2026-12-26-la-mentira-de-leclerc-a-su-papa (aún sin 24 h). No saques conclusiones de ellos todavía.
+- **Ya en cola (aún no publicados):** `2026-12-27-el-campeon-que-rechazo-el-numero-1` prueba pregunta_directa; `2026-12-27-el-dia-que-senna-freno-por-comas` prueba pregunta_directa; `2026-12-27-la-foto-del-pedal-secreto` prueba pregunta_directa; `2026-12-27-por-que-las-llantas-son-negras` prueba pregunta_directa; `2026-12-28-por-que-la-primera-gasolinera-del-mundo-` prueba pregunta_directa; `2026-12-28-por-que-una-marca-de-llantas-elige-los-m` prueba pregunta_directa; `2026-12-30-interlagos-2024-anime-verstappen-del-17-` prueba historia. No repitas esas pruebas.
+- **Esperando datos:** 2026-12-27-la-licencia-de-verstappen (aún sin 24 h). No saques conclusiones de ellos todavía.
 
 ## Principios generales (no salen de tus datos; los datos mandan cuando los contradigan)
 - El primer segundo decide: el fotograma 0 ya en movimiento y una frase que hable directo a quien mira, escrita grande en pantalla.
