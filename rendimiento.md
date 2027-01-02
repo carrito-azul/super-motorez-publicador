@@ -2,7 +2,7 @@
 
 Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo edites a mano.** CODE ART lo lee antes de escribir cada guion (`AGENTS.md`). Lo que dice aquí son datos; lo que el creador pide sigue mandando.
 
-Última medición: 2027-01-01 20:31 · Videos medidos: 31 · Con dato de 24 h: 30 · Meta: 50.000 reproducciones en un video
+Última medición: 2027-01-01 20:45 · Videos medidos: 31 · Con dato de 24 h: 30 · Meta: 50.000 reproducciones en un video
 
 ## Dónde estamos
 - **Récord del sistema:** `2026-12-18-por-que-verstappen-lloro-en-plena-entrev` con 194.414 reproducciones (medición 7d). Gancho: «¿Por qué Max Verstappen, cuatro veces campeón del mundo, se puso a llorar en plena entrevista?».
@@ -40,7 +40,7 @@ Lo escribe solo la nube (GitHub) cada vez que llega una medición nueva. **No lo
 | `2026-12-26-el-volante-que-tiembla-a-cien` | 12-26 20:31 | sintoma_con_paradoja | 49 s | 20.476 | 33 % | 41 % | 1.0 | 2.0 | 25.790 vistas (72h) |
 | `2026-12-26-el-auto-que-se-va-de-lado` | 12-27 20:32 | sintoma_pregunta_corta | 48 s | 1.575 | 28 % | 38 % | 1.5 | 1.5 | 1.591 vistas (72h) |
 | `2026-12-26-la-mama-de-checo-le-bloqueo-las-llamadas` | 12-28 20:32 | pregunta_directa | 56 s | 13.596 | 20 % | 59 % | 2.8 | 11.7 | 15.535 vistas (72h) |
-| `2026-12-26-la-mentira-de-leclerc-a-su-papa` | 12-29 20:32 | pregunta_directa | 52 s | 1.796 | 34 % | 42 % | 0.7 | 7.5 | 1.796 vistas (24h) |
+| `2026-12-26-la-mentira-de-leclerc-a-su-papa` | 12-29 20:32 | pregunta_directa | 52 s | 1.796 | 34 % | 42 % | 0.7 | 7.5 | 1.825 vistas (72h) |
 | `2026-12-27-la-licencia-de-verstappen` | 12-30 20:32 | pregunta_directa | 54 s | 12.603 | 25 % | 47 % | 2.8 | 5.8 | 12.603 vistas (24h) |
 | `2026-12-27-el-dia-que-senna-freno-por-comas` | 12-31 20:31 | pregunta_directa | 56 s | 176 | 60 % | 32 % | 10.6 | 21.3 | 176 vistas (24h) |
 | `2026-12-27-el-campeon-que-rechazo-el-numero-1` | 01-01 20:31 | pregunta_directa | 52 s | — | — | — | — | — | — vistas (—) |
